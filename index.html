@@ -4,16 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>December &amp; Christmas Travel Deals 2026 (12.12, Year-End) | Overseas Life Lab</title>
-  <meta name="description" content="The year-end list I actually use: Traveloka 12.12 Epic Sale, tiket.com, KKday Xmas Sale, HopeGoo, Viator, Airalo and Wise — every deal with its real dates, conditions and my own link. Verified 6 December 2026.">
+  <script>
+    (function () {
+      var q = location.search;
+      var lang = (q.match(/[?&]lang=(en|id|ko)\b/i) || [])[1];
+      var tab = (q.match(/[?&]tab=(id|kr)\b/i) || [])[1];
+      lang = lang ? lang.toLowerCase() : '';
+      tab = tab ? tab.toLowerCase() : '';
+      var view = (lang === 'ko' || tab === 'kr') ? 'ko' : (lang === 'id' ? 'id' : 'en');
+      document.documentElement.setAttribute('data-lv', view);
+      document.documentElement.lang = view === 'ko' ? 'ko' : view;
+    })();
+  </script>
+  <meta name="description" content="Year-end travel deals for two audiences: leaving Indonesia (Traveloka 12.12, tiket.com, Airalo, Wise) and leaving Korea (KKday, HopeGoo, Viator, Airalo) — real dates, real conditions, my own links. Verified 6 December 2026.">
   <link rel="canonical" href="https://enoklee.github.io/holiday-deals/">
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Overseas Life Lab">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="id_ID">
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:url" content="https://enoklee.github.io/holiday-deals/">
   <meta property="og:title" content="December &amp; Christmas Travel Deals 2026 | Overseas Life Lab">
-  <meta property="og:description" content="12.12, Christmas and New Year deals for people living in Southeast Asia — with real dates, real conditions and no invented discounts.">
+  <meta property="og:description" content="12.12, Christmas and New Year deals — one tab for leaving Indonesia, one for leaving Korea. Real dates, real conditions, no invented discounts.">
   <meta property="og:image" content="https://enoklee.github.io/holiday-deals/og-image.jpg">
   <meta property="og:image:secure_url" content="https://enoklee.github.io/holiday-deals/og-image.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -23,7 +36,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="December &amp; Christmas Travel Deals 2026 | Overseas Life Lab">
-  <meta name="twitter:description" content="12.12, Christmas and New Year deals for people living in Southeast Asia — with real dates, real conditions, no invented discounts.">
+  <meta name="twitter:description" content="12.12, Christmas and New Year deals — one tab for leaving Indonesia, one for leaving Korea. Real dates, real conditions, no invented discounts.">
   <meta name="twitter:image" content="https://enoklee.github.io/holiday-deals/og-image.jpg">
   <meta name="twitter:image:alt" content="December travel deals 2026 — 12.12, Christmas and New Year, by Overseas Life Lab">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -47,7 +60,7 @@
     @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 800; font-display: swap; src: url('https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5.2.5/files/plus-jakarta-sans-latin-800-normal.woff2') format('woff2'); }
     body { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; }
     h1, h2, h3, .font-heading { font-family: 'Montserrat', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; }
-    html { scroll-behavior: smooth; scroll-padding-top: 132px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 124px; }
     .hero-bg {
       background-color: #0b2e21;
       background-image:
@@ -55,430 +68,687 @@
         radial-gradient(circle at 88% 8%, rgba(179,38,30,0.30) 0%, rgba(179,38,30,0) 42%),
         radial-gradient(circle at 70% 95%, rgba(20,80,58,0.85) 0%, rgba(11,46,33,0) 60%);
     }
-    .chip-scroll::-webkit-scrollbar { display: none; }
-    .chip-scroll { -ms-overflow-style: none; scrollbar-width: none; }
     /* Language switch */
     .lang-switch { display: inline-flex; align-items: center; padding: 2px; border-radius: 9999px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); }
-    .lang-switch button { appearance: none; border: 0; cursor: pointer; border-radius: 9999px; padding: 3px 8px; font-size: 11px; font-weight: 800; line-height: 1; letter-spacing: 0.01em; color: #e7e5e4; background: transparent; transition: background-color .15s ease, color .15s ease; font-family: inherit; }
+    .lang-switch button { appearance: none; border: 0; cursor: pointer; border-radius: 9999px; padding: 3px 9px; font-size: 11px; font-weight: 800; line-height: 1; letter-spacing: 0.01em; color: #e7e5e4; background: transparent; transition: background-color .15s ease, color .15s ease; font-family: inherit; }
     .lang-switch button:hover { color: #fff; background: rgba(255,255,255,0.10); }
     .lang-switch button[aria-pressed="true"] { background: #f59e0b; color: #08251b; }
+    /* Target tabs */
+    .tab-btn { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px 10px; border-radius: 14px; border: 1px solid #e7e5e4; background: #ffffff; color: #44403c; font-family: inherit; cursor: pointer; text-align: left; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+    .tab-btn:hover { border-color: #b3261e; color: #b3261e; }
+    .tab-btn[aria-pressed="true"] { background: #0b2e21; border-color: #0b2e21; color: #ffffff; box-shadow: 0 8px 20px -10px rgba(11,46,33,0.7); }
+    .tab-btn[aria-pressed="true"]:hover { color: #fcd34d; border-color: #0b2e21; }
+    .tab-btn[aria-pressed="true"] .tab-sub { color: rgba(255,255,255,0.62); }
+    .tab-sub { color: #78716c; }
+    [hidden] { display: none !important; }
+    /* Pre-paint language lock, set from the URL in <head> so a KR/ID link never flashes English */
+    html[data-lv="en"] [data-langview="id"], html[data-lv="en"] [data-langview="ko"],
+    html[data-lv="id"] [data-langview="en"], html[data-lv="id"] [data-langview="ko"],
+    html[data-lv="ko"] [data-langview="en"], html[data-lv="ko"] [data-langview="id"] { display: none !important; }
   </style>
 </head>
 <body class="bg-[#fbf7ef] text-stone-900 antialiased selection:bg-amber-100 selection:text-amber-900 min-h-screen">
 
   <!-- Navigation Bar -->
-  <nav class="bg-[#08251b] text-stone-300 px-4 py-2 sticky top-0 z-50 border-b border-[#123c2c]">
-    <div class="max-w-2xl mx-auto flex items-center justify-between gap-2">
+  <nav class="bg-[#08251b] text-stone-300 px-4 py-2 sticky top-0 z-50 border-b border-[#123c2c] h-[38px] flex items-center">
+    <div class="max-w-2xl mx-auto w-full flex items-center justify-between gap-2">
       <a href="https://enoklee.github.io/holiday-deals/" class="min-w-0 text-sm font-bold text-white flex items-center gap-1.5 hover:text-amber-300 transition">
-        <span>🎄</span> <span class="truncate">Overseas Life Lab</span> <span class="text-xs text-stone-500 font-medium hidden sm:inline whitespace-nowrap" data-ko="| 연말 특가">| Year-End Deals</span>
+        <span>🎄</span> <span class="truncate">Overseas Life Lab</span>
       </a>
-      <div class="flex items-center gap-2 text-xs font-semibold shrink-0">
-        <a href="https://vi.me/s/overseaslifelab" target="_blank" rel="noopener noreferrer sponsored" class="px-3 py-1 rounded-full bg-amber-600 hover:bg-amber-500 text-white font-bold transition flex items-center gap-1">
-          <span class="hidden sm:inline">Viator Shop</span><span class="sm:hidden">Shop</span>
-          <span>↗</span>
-        </a>
-        <div class="lang-switch" role="group" aria-label="Language / 언어">
-          <button type="button" data-lang-btn="ko" aria-pressed="false" lang="ko">한국어</button>
-          <button type="button" data-lang-btn="en" aria-pressed="true" lang="en">EN</button>
-        </div>
+      <div class="lang-switch shrink-0" role="group" aria-label="Language / Bahasa / 언어">
+        <button type="button" data-lang-btn="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-lang-btn="id" aria-pressed="false" lang="id">ID</button>
+        <button type="button" data-lang-btn="ko" aria-pressed="false" lang="ko">한국어</button>
       </div>
     </div>
   </nav>
 
-  <!-- Announcement Bar -->
-  <div class="bg-gradient-to-r from-[#b3261e] via-[#8f1f19] to-[#0b2e21] text-white px-4 py-2 text-center text-[11px] sm:text-xs font-medium tracking-wide" data-ko="🎁 2026년 12월 6일 확인 · 수량 한정 특가는 빨리 마감됩니다 · 가격은 각 플랫폼 자체 통화 기준">
-    🎁 Verified 6 December 2026 · Quota-based deals end fast · Prices shown in each platform's own currency
+  <!-- ============================================================ -->
+  <!-- HERO · ENGLISH (Indonesia tab)                                -->
+  <!-- ============================================================ -->
+  <div data-langview="en">
+    <div class="bg-gradient-to-r from-[#b3261e] via-[#8f1f19] to-[#0b2e21] text-white px-4 py-2 text-center text-[11px] sm:text-xs font-medium tracking-wide">
+      🎁 Verified 6 December 2026 · Quota-based deals end fast · Prices in each platform's own currency
+    </div>
+
+    <header class="hero-bg text-white">
+      <div class="max-w-2xl mx-auto px-5 pt-8 pb-7 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-amber-100 text-xs font-semibold mb-3">
+          <span>✨</span> 12.12 · Christmas · New Year
+        </div>
+        <h1 class="text-[26px] sm:text-4xl font-extrabold tracking-tight leading-tight mb-3">
+          December deals for people<br class="hidden sm:inline"> who actually live here
+        </h1>
+        <p class="text-stone-200 text-sm leading-relaxed max-w-lg mx-auto mb-4">
+          Four deals worth your time if you are flying out of Indonesia this December — with the dates, quotas and conditions I checked myself on <strong class="text-amber-200">6 December 2026</strong>.
+        </p>
+        <p class="text-[11px] text-stone-400 mb-5">Baca dalam Bahasa Indonesia: tekan <span class="font-bold text-stone-200">ID</span> di kanan atas.</p>
+
+        <div class="grid grid-cols-3 gap-2 max-w-md mx-auto text-center">
+          <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-2.5">
+            <div class="text-lg sm:text-xl font-extrabold text-amber-200">4</div>
+            <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5">picked for this tab</div>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-2.5">
+            <div class="text-lg sm:text-xl font-extrabold text-amber-200">12 Dec</div>
+            <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5">the peak day</div>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-2.5">
+            <div class="text-lg sm:text-xl font-extrabold text-amber-200">0</div>
+            <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5">made-up discounts</div>
+          </div>
+        </div>
+      </div>
+    </header>
   </div>
 
-  <!-- Hero -->
-  <header class="hero-bg text-white">
-    <div class="max-w-2xl mx-auto px-5 pt-10 pb-9 text-center">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-amber-100 text-xs font-semibold mb-4" data-ko="&lt;span&gt;✨&lt;/span&gt; 12.12 · 크리스마스 · 새해 2026">
-        <span>✨</span> 12.12 · Christmas · New Year 2026
-      </div>
-      <h1 class="text-[28px] sm:text-4xl font-extrabold tracking-tight leading-tight mb-4" data-ko="여기 사는 사람이 진짜 쓰는&lt;br class=&quot;hidden sm:inline&quot;&gt; 12월 여행 특가">
-        December Deals for People<br class="hidden sm:inline"> Who Actually Live Here
-      </h1>
-      <p class="text-stone-200 text-sm sm:text-base leading-relaxed max-w-lg mx-auto mb-6" data-ko="12월은 동남아 모든 플랫폼이 같은 날 세일을 여는 단 한 달이고, 조건이 빠진 홍보 글이 많아서, &lt;strong class=&quot;text-amber-200&quot;&gt;2026년 12월 6일&lt;/strong&gt; 제가 직접 확인한 연말 프로모션의 실제 기간과 조건, 링크만 담백하게 정리했습니다.">
-        December is the one month when every platform in Southeast Asia launches a sale on the same day, and many promo posts leave out the conditions. Here is a short list of the year-end offers I checked myself on <strong class="text-amber-200">6 December 2026</strong>, with their actual dates, terms, and links.
-      </p>
-
-      <div class="grid grid-cols-3 gap-2 max-w-md mx-auto text-center">
-        <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-3">
-          <div class="text-lg sm:text-xl font-extrabold text-amber-200">7</div>
-          <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5" data-ko="예약 가능한 특가">bookable deals</div>
-        </div>
-        <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-3">
-          <div class="text-lg sm:text-xl font-extrabold text-amber-200" data-ko="12.12">12 Dec</div>
-          <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5" data-ko="가장 붐비는 날">the peak day</div>
-        </div>
-        <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-3">
-          <div class="text-lg sm:text-xl font-extrabold text-amber-200">0</div>
-          <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5" data-ko="꾸며낸 할인">made-up discounts</div>
-        </div>
-      </div>
+  <!-- ============================================================ -->
+  <!-- HERO · BAHASA INDONESIA (Indonesia tab)                       -->
+  <!-- ============================================================ -->
+  <div data-langview="id" hidden>
+    <div class="bg-gradient-to-r from-[#b3261e] via-[#8f1f19] to-[#0b2e21] text-white px-4 py-2 text-center text-[11px] sm:text-xs font-medium tracking-wide">
+      🎁 Diperiksa 6 Desember 2026 · Promo berkuota cepat habis · Harga dalam mata uang masing-masing platform
     </div>
-  </header>
 
-  <!-- Quick jump chips -->
-  <div class="sticky top-[41px] z-40 bg-[#fbf7ef]/95 backdrop-blur border-b border-stone-200">
-    <div class="max-w-2xl mx-auto px-3 py-2 overflow-x-auto chip-scroll sm:overflow-visible">
-      <div class="flex gap-1.5 w-max sm:w-auto sm:flex-wrap text-[11px] font-bold whitespace-nowrap">
-        <a href="#traveloka" class="px-2.5 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 hover:border-[#b3261e] hover:text-[#b3261e] transition">✈️ Traveloka</a>
-        <a href="#tiket" class="px-2.5 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 hover:border-[#b3261e] hover:text-[#b3261e] transition">🎫 tiket.com</a>
-        <a href="#kkday" class="px-2.5 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 hover:border-[#b3261e] hover:text-[#b3261e] transition">🎡 KKday</a>
-        <a href="#hopegoo" class="px-2.5 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 hover:border-[#b3261e] hover:text-[#b3261e] transition">🏨 HopeGoo</a>
-        <a href="#viator" class="px-2.5 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 hover:border-[#b3261e] hover:text-[#b3261e] transition">🎆 Viator</a>
-        <a href="#airalo" class="px-2.5 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 hover:border-[#b3261e] hover:text-[#b3261e] transition">📶 Airalo</a>
-        <a href="#wise" class="px-2.5 py-1.5 rounded-full bg-white border border-stone-200 text-stone-700 hover:border-[#b3261e] hover:text-[#b3261e] transition">💳 Wise</a>
-        <a href="#guides" class="px-2.5 py-1.5 rounded-full bg-[#0b2e21] text-white hover:bg-[#14503a] transition" data-ko="🗺️ 무료 가이드">🗺️ Free guides</a>
+    <header class="hero-bg text-white">
+      <div class="max-w-2xl mx-auto px-5 pt-8 pb-7 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-amber-100 text-xs font-semibold mb-3">
+          <span>✨</span> 12.12 · Natal · Akhir Tahun
+        </div>
+        <h1 class="text-[26px] sm:text-4xl font-extrabold tracking-tight leading-tight mb-3">
+          Promo Desember untuk orang<br class="hidden sm:inline"> yang benar-benar tinggal di sini
+        </h1>
+        <p class="text-stone-200 text-sm leading-relaxed max-w-lg mx-auto mb-4">
+          Empat promo yang layak waktu Anda kalau bulan ini terbang keluar dari Indonesia — lengkap dengan tanggal, kuota, dan syarat yang saya periksa sendiri pada <strong class="text-amber-200">6 Desember 2026</strong>.
+        </p>
+        <p class="text-[11px] text-stone-400 mb-5">English version: tekan <span class="font-bold text-stone-200">EN</span> di kanan atas.</p>
+
+        <div class="grid grid-cols-3 gap-2 max-w-md mx-auto text-center">
+          <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-2.5">
+            <div class="text-lg sm:text-xl font-extrabold text-amber-200">4</div>
+            <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5">pilihan tab ini</div>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-2.5">
+            <div class="text-lg sm:text-xl font-extrabold text-amber-200">12 Des</div>
+            <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5">puncak promo</div>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-2.5">
+            <div class="text-lg sm:text-xl font-extrabold text-amber-200">0</div>
+            <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5">diskon karangan</div>
+          </div>
+        </div>
       </div>
+    </header>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- HERO · 한국어 (한국 출발 탭)                                    -->
+  <!-- ============================================================ -->
+  <div data-langview="ko" hidden>
+    <div class="bg-gradient-to-r from-[#b3261e] via-[#8f1f19] to-[#0b2e21] text-white px-4 py-2 text-center text-[11px] sm:text-xs font-medium tracking-wide">
+      🎁 2026년 12월 6일 확인 · 수량 한정 특가는 빨리 마감 · 가격은 각 플랫폼 자체 통화 기준
+    </div>
+
+    <header class="hero-bg text-white">
+      <div class="max-w-2xl mx-auto px-5 pt-8 pb-7 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-amber-100 text-xs font-semibold mb-3">
+          <span>✨</span> 12.12 · 크리스마스 · 연말
+        </div>
+        <h1 class="text-[26px] sm:text-4xl font-extrabold tracking-tight leading-tight mb-3">
+          한국에서 나가는<br class="hidden sm:inline"> 12월 해외여행 특가
+        </h1>
+        <p class="text-stone-200 text-sm leading-relaxed max-w-lg mx-auto mb-5">
+          12월에 한국에서 출국하는 분께 실제로 쓸모 있는 4개만 담았습니다. 2026년 12월 6일 직접 확인한 기간·조건이고, 시각은 한국 시간(KST)으로 적었습니다.
+        </p>
+
+        <div class="grid grid-cols-3 gap-2 max-w-md mx-auto text-center">
+          <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-2.5">
+            <div class="text-lg sm:text-xl font-extrabold text-amber-200">4</div>
+            <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5">이 탭에서 고른 링크</div>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-2.5">
+            <div class="text-lg sm:text-xl font-extrabold text-amber-200">01:00</div>
+            <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5">12월 12일 KKday 오픈</div>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-xl px-2 py-2.5">
+            <div class="text-lg sm:text-xl font-extrabold text-amber-200">0</div>
+            <div class="text-[10px] sm:text-[11px] text-stone-300 leading-tight mt-0.5">꾸며낸 할인</div>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- TARGET TABS                                                  -->
+  <!-- ============================================================ -->
+  <div class="sticky top-[38px] z-40 bg-[#fbf7ef]/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-2xl mx-auto px-3 py-2 grid grid-cols-2 gap-2">
+      <button type="button" class="tab-btn" data-tab-btn="id" aria-pressed="true">
+        <span class="text-xl leading-none">🇮🇩</span>
+        <span class="min-w-0">
+          <span class="block text-[13px] sm:text-sm font-extrabold leading-tight">From Indonesia</span>
+          <span class="tab-sub block text-[10px] font-semibold leading-tight">EN · ID</span>
+        </span>
+      </button>
+      <button type="button" class="tab-btn" data-tab-btn="kr" aria-pressed="false">
+        <span class="text-xl leading-none">🇰🇷</span>
+        <span class="min-w-0">
+          <span class="block text-[13px] sm:text-sm font-extrabold leading-tight">한국에서 해외여행</span>
+          <span class="tab-sub block text-[10px] font-semibold leading-tight">KR</span>
+        </span>
+      </button>
     </div>
   </div>
 
-  <main class="max-w-2xl mx-auto px-5 pt-8 pb-4">
+  <main class="max-w-2xl mx-auto px-4 pt-5 pb-4">
 
-    <!-- How to use -->
-    <section class="bg-white rounded-2xl border border-stone-200 p-5 mb-8 shadow-sm">
-      <h2 class="text-base font-extrabold text-stone-900 mb-2" data-ko="이 페이지 쓰는 법">How to use this page</h2>
-      <ul class="space-y-2 text-xs sm:text-sm text-stone-600 leading-relaxed">
-        <li data-ko="&lt;strong class=&quot;text-stone-900&quot;&gt;예약 순서:&lt;/strong&gt; 항공권 먼저, 호텔 다음, 액티비티는 마지막입니다. 아래 플래시세일 시각은 카드에 따로 적지 않은 한 모두 인도네시아 서부 시간(WIB) 기준입니다."><strong class="text-stone-900">Book in this order:</strong> flights first, hotel second, activities last. The flash-sale windows below are all WIB (Jakarta time) unless the card says otherwise.</li>
-        <li data-ko="&lt;strong class=&quot;text-stone-900&quot;&gt;기대할 건 쿼터지 약속이 아닙니다.&lt;/strong&gt; 전부 수량 한정 선착순입니다. 결제 화면에서 할인이 안 뜨면 쿼터가 끝난 것이니, 나중에 뜨겠지 하고 결제하지 마세요."><strong class="text-stone-900">Expect quotas, not promises.</strong> Every one of these is limited and first-come-first-served. If the discount does not show at checkout, the quota is gone — do not pay hoping it appears later.</li>
-        <li data-ko="&lt;strong class=&quot;text-stone-900&quot;&gt;배너가 아니라 최종 결제 금액을 보세요.&lt;/strong&gt; 시즌 가격은 환율과 날짜에 따라 움직입니다. 여기 적은 값은 2026년 12월 6일 각 플랫폼이 실제로 공지한 내용이고, 결정은 결제 화면이 합니다."><strong class="text-stone-900">Check the final price, not the banner.</strong> Seasonal prices move with exchange rates and dates. I list what each platform actually announced on 6 December 2026; the checkout page is the only thing that decides.</li>
-      </ul>
-      <p class="mt-3 text-[11px] text-stone-500" data-ko="이 페이지의 링크는 제휴 링크입니다. 결제 금액은 똑같고, 저는 작은 수수료를 받을 수 있습니다. 전체 고지는 맨 아래에 있습니다.">Links on this page are affiliate links. You pay the same price; I may earn a small commission. Full disclosure at the bottom.</p>
-    </section>
+    <!-- ====================================================================== -->
+    <!-- PANEL · ENGLISH                                                        -->
+    <!-- ====================================================================== -->
+    <div data-langview="en">
 
-    <!-- ================= TRAVELOKA ================= -->
-    <section id="traveloka" class="scroll-mt-24 mb-6">
-      <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
-        <div class="bg-gradient-to-r from-[#0064d2] to-[#0a8fe8] px-5 py-3 flex items-center justify-between gap-3">
-          <div class="flex items-center gap-2 text-white">
-            <span class="text-lg">✈️</span>
-            <span class="font-extrabold text-sm tracking-wide">Traveloka</span>
-          </div>
-          <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full" data-ko="12.12 에픽 세일">12.12 EPIC SALE</span>
-        </div>
-        <div class="p-5">
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-[11px] font-bold bg-blue-50 text-blue-700 px-2 py-0.5 rounded" data-ko="2026년 12월 3일 – 12일">3 – 12 December 2026</span>
-            <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded" data-ko="12월 12일 종료">Ends 12 Dec</span>
-          </div>
-          <h3 class="font-extrabold text-lg text-stone-900 leading-snug" data-ko="이달의 최대 규모 — 항공권, 호텔, 액티비티">The biggest one of the month — flights, hotels, attractions</h3>
-          <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
-            <li data-ko="🎌 &lt;strong&gt;자카르타 ⇄ 일본&lt;/strong&gt; 왕복 최저 &lt;strong&gt;Rp 4,000,000&lt;/strong&gt;.">🎌 <strong>Jakarta ⇄ Japan</strong> round trip from <strong>Rp 4,000,000</strong>.</li>
-            <li data-ko="🌴 &lt;strong&gt;자카르타 ⇄ 발리&lt;/strong&gt; 왕복 최저 &lt;strong&gt;Rp 1,200,000&lt;/strong&gt;.">🌴 <strong>Jakarta ⇄ Bali</strong> round trip from <strong>Rp 1,200,000</strong>.</li>
-            <li data-ko="🏨 매일 플래시세일에서 &lt;strong&gt;호텔·액티비티 티켓 최저 Rp 120,000&lt;/strong&gt;.">🏨 <strong>Hotels and attraction tickets from Rp 120,000</strong> in the daily flash sales.</li>
-            <li data-ko="⏰ 플래시세일 시각(WIB): &lt;strong&gt;10:00&lt;/strong&gt; 액티비티 · &lt;strong&gt;11:00&lt;/strong&gt; 항공권 · &lt;strong&gt;19:00&lt;/strong&gt; 호텔.">⏰ Flash-sale clock (WIB): <strong>10:00</strong> attractions · <strong>11:00</strong> flights · <strong>19:00</strong> hotels.</li>
-            <li data-ko="🌙 피크 추가 혜택: 추가 쿼터 쿠폰 &lt;strong&gt;12월 9–12일&lt;/strong&gt;, EPIC 나이트 세일 &lt;strong&gt;12월 12일 00:00–01:00&lt;/strong&gt;, 서프라이즈 쿠폰 &lt;strong&gt;12월 12일 12:00–12:12&lt;/strong&gt;.">🌙 Peak extras: extra-quota coupons <strong>9–12 Dec</strong>, EPIC Night Sale <strong>12 Dec 00:00–01:00</strong>, surprise coupon <strong>12 Dec 12:00–12:12</strong>.</li>
-          </ul>
-          <p class="mt-3 text-[11px] text-stone-600 bg-stone-50 p-2.5 rounded-lg border-l-2 border-blue-500" data-ko="&lt;strong&gt;조건:&lt;/strong&gt; 프로모션 운임은 프로모션에 포함된 노선과 여행 날짜에만 적용되고, 좌석·객실 재고와 일일 쿼터에 따라 달라집니다. 은행·후불 할인 쿠폰은 카드별로 다르고, 다른 바우처와 모두 중복 적용되지는 않습니다.">
-            <strong>Conditions:</strong> promotional fares apply to the routes and travel dates inside the promo, subject to seat and room availability and daily quota. Bank and pay-later coupons differ by card and are not combinable with every other voucher.
-          </p>
-          <a href="https://invl.me/clob1c6" target="_blank" rel="noopener noreferrer sponsored" class="mt-4 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#0064d2] hover:bg-[#0052ae] text-white text-sm font-extrabold rounded-xl transition shadow-sm" data-ko="Traveloka 프로모션 보기 &lt;span&gt;→&lt;/span&gt;">
-            See Traveloka promotions <span>→</span>
-          </a>
-        </div>
-      </article>
-    </section>
+      <section class="bg-white rounded-2xl border border-stone-200 p-4 mb-5 shadow-sm">
+        <h2 class="text-sm font-extrabold text-stone-900 mb-2">Two rules before you click</h2>
+        <ul class="space-y-1.5 text-[12.5px] text-stone-600 leading-relaxed">
+          <li><strong class="text-stone-900">Quota, not promise.</strong> Everything here is first-come and limited. If the discount does not show at checkout, the quota is gone — do not pay hoping it appears later.</li>
+          <li><strong class="text-stone-900">Final price, not banner.</strong> These are what each platform announced on 6 December 2026; the checkout page decides.</li>
+        </ul>
+        <p class="mt-2 text-[11px] text-stone-500">Links here are affiliate links. You pay the same price; I may earn a small commission. Full disclosure at the bottom.</p>
+      </section>
 
-    <!-- ================= TIKET.COM ================= -->
-    <section id="tiket" class="scroll-mt-24 mb-6">
-      <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
-        <div class="bg-gradient-to-r from-[#0a3f8f] to-[#1a63c9] px-5 py-3 flex items-center justify-between gap-3">
-          <div class="flex items-center gap-2 text-white">
-            <span class="text-lg">🎫</span>
-            <span class="font-extrabold text-sm tracking-wide">tiket.com</span>
+      <!-- Traveloka -->
+      <section id="en-traveloka" class="scroll-mt-28 mb-4">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#0064d2] to-[#0a8fe8] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>✈️</span><span class="font-extrabold text-sm tracking-wide">Traveloka</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">12.12 EPIC SALE</span>
           </div>
-          <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full" data-ko="연말 특가">YEAR-END</span>
-        </div>
-        <div class="p-5">
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-[11px] font-bold bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded" data-ko="2026년 12월 7일 – 2027년 1월 3일">7 Dec 2026 – 3 Jan 2027</span>
-            <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded" data-ko="인도네시아">Indonesia</span>
-          </div>
-          <h3 class="font-extrabold text-lg text-stone-900 leading-snug" data-ko="OVO나 Gojek 지갑이 있다면 이쪽">The one for anyone with an OVO or Gojek wallet</h3>
-          <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed" data-ko="tiket.com의 연말 '더블 데이트'는 12.12를 넘어 새해까지 이어지고, 할인이 결제 때 정상가 위에 얹힙니다 — 마지막 순간에 크리스마스 호텔을 잡을 때 딱 좋은 구조예요.">
-            tiket.com's year-end "Double Date" runs past 12.12 into the New Year, and the discount stacks on top of the normal price at payment — which is exactly what you want for a last-minute Christmas hotel.
-          </p>
-          <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
-            <li data-ko="💸 &lt;strong&gt;OVO Cash&lt;/strong&gt;로 결제하면 Rp 2,000,000 이상 결제에 &lt;strong&gt;Rp 90,000 할인&lt;/strong&gt; (Rp 4,000,000 이상이면 최대 &lt;strong&gt;Rp 175,000 할인&lt;/strong&gt;).">💸 <strong>Rp 90,000 off</strong> a transaction of Rp 2,000,000+ (up to <strong>Rp 175,000 off</strong> from Rp 4,000,000+) when you pay with <strong>OVO Cash</strong>.</li>
-            <li data-ko="🛍️ Gojek PLUS 멤버: &lt;strong&gt;호텔 5% 할인&lt;/strong&gt;(최대 Rp 150,000), 액티비티 5% 할인(최대 Rp 50,000), 최소 결제액 없음 — 2026년 12월 31일까지.">🛍️ Gojek PLUS members: <strong>5% off hotels</strong> (max Rp 150,000) and 5% off things-to-do (max Rp 50,000), no minimum — through 31 Dec 2026.</li>
-            <li data-ko="🗓️ OVO 연말 기간은 &lt;strong&gt;2026년 12월 7일 – 2027년 1월 3일&lt;/strong&gt;이고, 사용자별 한도가 있습니다.">🗓️ The OVO year-end window is <strong>7 Dec 2026 – 3 Jan 2027</strong>, with per-user caps.</li>
-          </ul>
-          <p class="mt-3 text-[11px] text-stone-600 bg-stone-50 p-2.5 rounded-lg border-l-2 border-indigo-500" data-ko="&lt;strong&gt;조건:&lt;/strong&gt; OVO 단계별 할인은 OVO Cash 결제와 단계별 최소 결제액이 필요하고 일일 쿼터가 한정입니다. Gojek PLUS 혜택은 Gojek 앱에서 먼저 받아야 합니다. 현장 결제(페이앳호텔) 예약은 대부분 여기서 제외됩니다.">
-            <strong>Conditions:</strong> the OVO tiers require OVO Cash payment and a minimum spend per tier, with limited daily quota; Gojek PLUS benefits must be claimed inside the Gojek app first. Pay-at-hotel bookings are excluded from most of these.
-          </p>
-          <a href="https://invl.app/clob1bq" target="_blank" rel="noopener noreferrer sponsored" class="mt-4 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#0a3f8f] hover:bg-[#08337a] text-white text-sm font-extrabold rounded-xl transition shadow-sm" data-ko="tiket.com에서 항공권·호텔 검색 &lt;span&gt;→&lt;/span&gt;">
-            Search flights &amp; hotels on tiket.com <span>→</span>
-          </a>
-        </div>
-      </article>
-    </section>
-
-    <!-- ================= KKDAY ================= -->
-    <section id="kkday" class="scroll-mt-24 mb-6">
-      <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
-        <div class="bg-gradient-to-r from-[#00a3c4] to-[#1fc8b4] px-5 py-3 flex items-center justify-between gap-3">
-          <div class="flex items-center gap-2 text-white">
-            <span class="text-lg">🎡</span>
-            <span class="font-extrabold text-sm tracking-wide">KKday</span>
-          </div>
-          <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full" data-ko="12.12 크리스마스 세일">12.12 XMAS SALE</span>
-        </div>
-        <div class="p-5">
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-[11px] font-bold bg-teal-50 text-teal-700 px-2 py-0.5 rounded" data-ko="2026년 12월 1일 – 14일">1 – 14 December 2026</span>
-            <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded" data-ko="투어·티켓">Tours &amp; tickets</span>
-          </div>
-          <h3 class="font-extrabold text-lg text-stone-900 leading-snug" data-ko="일본·한국에서 크리스마스? 이 세일이 맞습니다">Christmas in Japan or Korea? This is the sale for it</h3>
-          <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
-            <li data-ko="🎟️ &lt;strong&gt;12.12 쿠폰은 12월 12일 00:00(UTC+8)&lt;/strong&gt;에 열립니다 — 일본·한국 겨울 투어, 픽업, 액티비티 티켓 최대 &lt;strong&gt;20% 할인&lt;/strong&gt;.">🎟️ <strong>12.12 coupons drop 12 December, 12:00 AM (UTC+8)</strong> — up to <strong>20% off</strong> selected Japan and Korea winter tours, transfers and attraction tickets.</li>
-            <li data-ko="🎢 &lt;strong&gt;유니버설 스튜디오 재팬 1+1&lt;/strong&gt;이 12월 12일 00:00부터 — 수량 한정이라 금방 사라집니다.">🎢 <strong>Universal Studios Japan: buy 1 get 1</strong> on 12 December from 12:00 AM — limited quantity, gone fast.</li>
-            <li data-ko="❄️ 세일 페이지에는 도쿄·서울 최대 20% 할인과 서울 출발 스키 데이 투어도 겨울 시즌 동안 모여 있습니다.">❄️ The sale page also gathers up to 20% off Tokyo/Seoul selections and ski-day tours from Seoul for the winter season.</li>
-          </ul>
-          <p class="mt-3 text-[11px] text-stone-600 bg-stone-50 p-2.5 rounded-lg border-l-2 border-teal-500" data-ko="&lt;strong&gt;조건:&lt;/strong&gt; 쿠폰 코드는 1인 1회, 최소 결제액과 할인 한도가 있고, 일부는 특정 KKday 사이트 전용입니다(상품 페이지별로 표기). 코드를 놓치거나 예약을 취소해도 재발급되지 않습니다.">
-            <strong>Conditions:</strong> coupon codes are one use per user, with a minimum spend and a cap, and some are limited to a specific KKday site (each product page lists its own). No reissue if you forget the code or cancel the booking.
-          </p>
-          <a href="https://invl.me/clob1bz" target="_blank" rel="noopener noreferrer sponsored" class="mt-4 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#00a3c4] hover:bg-[#008da9] text-white text-sm font-extrabold rounded-xl transition shadow-sm" data-ko="KKday 12.12 크리스마스 세일 열기 &lt;span&gt;→&lt;/span&gt;">
-            Open the KKday 12.12 Xmas Sale <span>→</span>
-          </a>
-        </div>
-      </article>
-    </section>
-
-    <!-- ================= HOPEGOO ================= -->
-    <section id="hopegoo" class="scroll-mt-24 mb-6">
-      <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
-        <div class="bg-gradient-to-r from-[#f05a28] to-[#ff8a3d] px-5 py-3 flex items-center justify-between gap-3">
-          <div class="flex items-center gap-2 text-white">
-            <span class="text-lg">🏨</span>
-            <span class="font-extrabold text-sm tracking-wide">HopeGoo</span>
-          </div>
-          <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full" data-ko="크리스마스 얼리버드">CHRISTMAS EARLY BIRD</span>
-        </div>
-        <div class="p-5">
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-[11px] font-bold bg-orange-50 text-orange-700 px-2 py-0.5 rounded" data-ko="2026년 11월 9일 – 12월 27일">9 Nov – 27 December 2026</span>
-            <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded" data-ko="매일 쿠폰 받기">Claim coupons daily</span>
-          </div>
-          <h3 class="font-extrabold text-lg text-stone-900 leading-snug" data-ko="코드 없이 받는 쿠폰 — 호텔 할인 게임까지">Free coupons without a code — plus a daily game for hotel discounts</h3>
-          <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
-            <li data-ko="🎫 크리스마스 얼리버드 페이지에서 &lt;strong&gt;코드 찾지 않고 받는 쿠폰 7장&lt;/strong&gt;: 순운임 HK$1,000 이상 국제선 &lt;strong&gt;HK$45–65 할인&lt;/strong&gt;, 홍콩·마카오·대만 호텔 &lt;strong&gt;10% 할인&lt;/strong&gt;(최대 HK$188).">🎫 <strong>Seven coupons you can claim without hunting for a code</strong> on the Christmas Early Bird page: international flight coupons of <strong>HK$45–65 off</strong> a net fare from HK$1,000, and <strong>10% off</strong> Hong Kong / Macau / Taiwan hotels (max HK$188).</li>
-            <li data-ko="🎮 매일 '점프' 게임으로 호텔 쿠폰을 받습니다 — &lt;strong&gt;화요일엔 국제 호텔 최대 20% 할인&lt;/strong&gt;(최대 HK$288), 금·토요일은 호텔 포인트 배수.">🎮 The daily "jump" game pays out hotel coupons — <strong>Tuesdays up to 20% off an international hotel</strong> (max HK$288), Fridays and Saturdays hotel point multipliers.</li>
-            <li data-ko="🕶️ HopeGoo 가격은 HKD로 정산되고, 호텔 페이지에 객실 요금과 세금 포함 총액이 나란히 나옵니다 — 아고다·부킹과 비교할 때 편합니다.">🕶️ Prices on HopeGoo settle in HKD, and the hotel pages show the room rate and the tax-inclusive total side by side — useful when comparing with Agoda or Booking.</li>
-          </ul>
-          <p class="mt-3 text-[11px] text-stone-600 bg-stone-50 p-2.5 rounded-lg border-l-2 border-orange-500" data-ko="&lt;strong&gt;조건:&lt;/strong&gt; 모든 쿠폰은 &lt;strong&gt;받은 날부터 7일 뒤 만료&lt;/strong&gt;됩니다 — 예약할 날 받으세요. 미리 받아두면 그냥 사라집니다. 중국 본토 호텔 쿠폰과 일부 게임 상품은 앱 전용이고, 주문당 1장만 쓸 수 있습니다.">
-            <strong>Conditions:</strong> every coupon expires <strong>7 days after you claim it</strong> — claim on the day you plan to book, not two weeks early. Mainland-China hotel coupons and some game prizes are app-only; one coupon per order.
-          </p>
-          <a href="https://www.anrdoezrs.net/click-101925448-17311342" target="_blank" rel="noopener noreferrer sponsored" class="mt-4 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#f05a28] hover:bg-[#d94d1f] text-white text-sm font-extrabold rounded-xl transition shadow-sm" data-ko="HopeGoo 열고 쿠폰 받기 &lt;span&gt;→&lt;/span&gt;">
-            Open HopeGoo &amp; claim the coupons <span>→</span>
-          </a>
-        </div>
-      </article>
-    </section>
-
-    <!-- ================= VIATOR ================= -->
-    <section id="viator" class="scroll-mt-24 mb-6">
-      <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
-        <div class="bg-gradient-to-r from-[#00875a] to-[#00b087] px-5 py-3 flex items-center justify-between gap-3">
-          <div class="flex items-center gap-2 text-white">
-            <span class="text-lg">🎆</span>
-            <span class="font-extrabold text-sm tracking-wide">Viator</span>
-          </div>
-          <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full" data-ko="내 샵">MY SHOP</span>
-        </div>
-        <div class="p-5">
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded" data-ko="크리스마스 이브 · 연말">Christmas Eve &amp; NYE</span>
-            <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded" data-ko="방콕 · 발리 · 시드니">Bangkok · Bali · Sydney</span>
-          </div>
-          <h3 class="font-extrabold text-lg text-stone-900 leading-snug" data-ko="가장 먼저 매진되는 밤: 크리스마스 이브와 연말">The nights that sell out first: Christmas Eve and New Year's Eve</h3>
-          <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed" data-ko="디너 크루즈, 루프톱 파티, 사원 투어, 전세 기사 — 12월 24·25·31일은 좋은 시간대가 몇 주 전에 사라지는 날입니다. 제 샵에는 방콕, 발리, 한국, 호주 여행용으로 직접 고른 투어만 담아 두었습니다.">
-            Dinner cruises, rooftop parties, temple tours and private drivers — December 24, 25 and 31 are the three dates where the good slots disappear weeks ahead. My shop keeps the ones I would book myself for Bangkok, Bali, Korea, and Australia trips.
-          </p>
-          <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
-            <li data-ko="✅ 대부분 &lt;strong&gt;24시간 전까지 무료 취소&lt;/strong&gt;가 됩니다 — 상품마다 정책이 다르니 그 줄을 읽어보세요.">✅ Most experiences show <strong>free cancellation up to 24 hours before</strong> — each listing states its own policy, so read that line.</li>
-            <li data-ko="💳 많은 투어가 &lt;strong&gt;'지금 예약, 나중에 결제'&lt;/strong&gt;를 제공해서 오늘 돈을 내지 않고 크리스마스 이브 자리를 잡아둘 수 있습니다.">💳 Many tours offer <strong>"reserve now, pay later"</strong>, so you can hold a Christmas Eve slot without paying today.</li>
-            <li data-ko="👨‍👩‍👧 아이와 함께라면 '프라이빗 투어'로 거르세요 — 성수기엔 단체 투어가 급하게 돌아갑니다.">👨‍👩‍👧 Booking for a family with kids? Filter by "private tour" — the group tours get rushed in peak season.</li>
-          </ul>
-          <p class="mt-3 text-[11px] text-stone-600 bg-stone-50 p-2.5 rounded-lg border-l-2 border-emerald-500" data-ko="&lt;strong&gt;참고:&lt;/strong&gt; Viator는 사이트 전체에 공개된 상시 코드를 운영하지 않습니다 — 없는 코드를 만들어 붙이지 않겠습니다. 이 카드에 있는 건 예약 기간과 취소 조건이고, 크리스마스 주간에는 5% 코드보다 그게 더 중요합니다.">
-            <strong>Note:</strong> Viator does not run one public sitewide code — I am not going to invent one. What is on this card is the booking window and the cancellation terms, which matter more in Christmas week than a 5% code.
-          </p>
-          <a href="https://vi.me/s/overseaslifelab" target="_blank" rel="noopener noreferrer sponsored" class="mt-4 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#00875a] hover:bg-[#006f4a] text-white text-sm font-extrabold rounded-xl transition shadow-sm" data-ko="제 Viator 샵 둘러보기 &lt;span&gt;→&lt;/span&gt;">
-            Browse my Viator shop <span>→</span>
-          </a>
-        </div>
-      </article>
-    </section>
-
-    <!-- ================= AIRALO ================= -->
-    <section id="airalo" class="scroll-mt-24 mb-6">
-      <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
-        <div class="bg-gradient-to-r from-[#ff6b00] to-[#ff9a3c] px-5 py-3 flex items-center justify-between gap-3">
-          <div class="flex items-center gap-2 text-white">
-            <span class="text-lg">📶</span>
-            <span class="font-extrabold text-sm tracking-wide">Airalo</span>
-          </div>
-          <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full">eSIM</span>
-        </div>
-        <div class="p-5">
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-[11px] font-bold bg-amber-50 text-amber-700 px-2 py-0.5 rounded" data-ko="2026년 12월 31일까지">Through 31 December 2026</span>
-            <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded" data-ko="첫 eSIM만">First eSIM only</span>
-          </div>
-          <h3 class="font-extrabold text-lg text-stone-900 leading-snug" data-ko="도착하면 데이터가 켜져 있게 — 첫 eSIM 15% 할인">Land with data already on — 15% off your first eSIM</h3>
-          <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
-            <li data-ko="📱 Airalo 12월 코드 &lt;strong&gt;DECEMBER15&lt;/strong&gt;로 &lt;strong&gt;첫 eSIM 15% 할인&lt;/strong&gt; — 공항에서 현지 유심 줄 서기가 제일 싫은 일본·한국 겨울 여행에 쓸 만합니다.">📱 Airalo's December code <strong>DECEMBER15</strong> takes <strong>15% off your first eSIM</strong> — worth it for a Japan or Korea winter trip where a local SIM queue at the airport is the last thing you want.</li>
-            <li data-ko="🌏 eSIM 하나로 200개국 이상을 커버하고, 비행기 타기 전에 설치해 두면 됩니다.">🌏 One eSIM covers 200+ countries and regions, and you install it before you fly.</li>
-            <li data-ko="🔗 제 추천 링크는 코드 대신 가입 크레딧을 줍니다 — &lt;strong&gt;주문당 한 가지 혜택&lt;/strong&gt;이니 장바구니에 더 큰 쪽을 고르세요.">🔗 My referral link adds a sign-up credit instead of the code — <strong>one offer per order</strong>, so pick whichever is bigger for your cart.</li>
-          </ul>
-          <p class="mt-3 text-[11px] text-stone-600 bg-stone-50 p-2.5 rounded-lg border-l-2 border-amber-500" data-ko="&lt;strong&gt;조건:&lt;/strong&gt; 신규 고객만, 1인 1회, Airmoney나 다른 추천 코드와 중복 불가. 2026년 12월 6일 Airalo 특가 페이지에 떠 있던 코드이고, 거부되면 그 페이지에 현재 코드가 있습니다. 결제 화면에서 입력하고 총액이 내려가는지 확인한 뒤 결제하세요.">
-            <strong>Conditions:</strong> new customers only, one use per person, cannot be combined with Airmoney or another referral code. It is the code Airalo showed on its deals page on 6 December 2026 — if it is rejected, the page lists the current one. Enter it at checkout and confirm the total drops before you pay.
-          </p>
-          <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-4 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm" data-ko="Airalo eSIM 받기 &lt;span&gt;→&lt;/span&gt;">
-            Get an Airalo eSIM <span>→</span>
-          </a>
-        </div>
-      </article>
-    </section>
-
-    <!-- ================= WISE ================= -->
-    <section id="wise" class="scroll-mt-24 mb-8">
-      <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
-        <div class="bg-gradient-to-r from-[#163300] to-[#2f5711] px-5 py-3 flex items-center justify-between gap-3">
-          <div class="flex items-center gap-2 text-white">
-            <span class="text-lg">💳</span>
-            <span class="font-extrabold text-sm tracking-wide">Wise</span>
-          </div>
-          <span class="text-[10px] font-bold bg-[#9fe870] text-[#163300] px-2 py-0.5 rounded-full" data-ko="초대">INVITE</span>
-        </div>
-        <div class="p-5">
-          <div class="flex flex-wrap items-center gap-2 mb-2">
-            <span class="text-[11px] font-bold bg-lime-50 text-lime-800 px-2 py-0.5 rounded" data-ko="상시">Always on</span>
-            <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded" data-ko="돈 관리용">For the money side</span>
-          </div>
-          <h3 class="font-extrabold text-lg text-stone-900 leading-snug" data-ko="첫 해외 송금 수수료 무료 — 그리고 정직한 환율">Fee-free first transfer — and the honest exchange rate</h3>
-          <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed" data-ko="여행은 싸게 잡고, 송금에서 아낀 돈을 잃지 마세요. 태국 호텔에 직접 결제하거나, 한국에 송금하거나, 여행용으로 몇 개 통화를 들고 있을 때: Wise는 '수수료 0%'로 부풀린 환율이 아니라 수수료를 미리 보여주는 중간 환율을 씁니다.">
-            Book the trip cheaply, then don't lose the savings on the transfer. Paying a hotel in Thailand, sending money home, or holding a few currencies for the trip: Wise uses the mid-market rate with the fee shown up front, not a marked-up "0% commission" rate.
-          </p>
-          <ul class="mt-3 space-y-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
-            <li data-ko="🎁 제 초대로 가입하면 &lt;strong&gt;첫 송금 수수료가 20,000 THB&lt;/strong&gt;(약 US$600)까지 무료입니다.">🎁 Sign up with my invite and your <strong>first transfer is fee-free up to 20,000 THB</strong> (about US$600).</li>
-            <li data-ko="🌐 40개 이상 통화로 보내고 여러 통화를 동시에 보관할 수 있습니다 — IDR로 월급 받고 THB나 AUD로 여행할 때 편합니다.">🌐 Send to 40+ currencies and hold balances in several at once — handy when you are paid in IDR and travel in THB or AUD.</li>
-          </ul>
-          <p class="mt-3 text-[11px] text-stone-600 bg-stone-50 p-2.5 rounded-lg border-l-2 border-lime-600" data-ko="&lt;strong&gt;조건:&lt;/strong&gt; 신규 고객만, 수수료 면제는 20,000 THB까지의 첫 송금에 적용되고 초대 페이지에는 거주 국가 기준 통화로 표시됩니다. 거주 국가에 따라 이용 가능 여부가 다릅니다.">
-            <strong>Conditions:</strong> new customers only; the fee waiver applies to the first transfer up to 20,000 THB and the invite page shows your own currency's version. Availability depends on your country of residence.
-          </p>
-          <a href="https://wise.com/invite/dic/chaeminl3" target="_blank" rel="noopener noreferrer sponsored" class="mt-4 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#163300] hover:bg-[#0f2400] text-[#9fe870] text-sm font-extrabold rounded-xl transition shadow-sm" data-ko="제 Wise 초대 링크 열기 &lt;span&gt;→&lt;/span&gt;">
-            Open my Wise invite <span>→</span>
-          </a>
-        </div>
-      </article>
-    </section>
-
-    <!-- ================= PEAK DAY TIMELINE ================= -->
-    <section class="bg-[#0b2e21] text-white rounded-2xl p-5 mb-8">
-      <h2 class="text-base font-extrabold text-amber-200 mb-1" data-ko="12월 12일 치트시트">The 12 December cheat sheet</h2>
-      <p class="text-xs text-stone-300 mb-4" data-ko="이번 달 알람을 하나만 맞춘다면 이 날로 맞추세요. 모든 시각은 WIB(자카르타) 기준입니다.">If you only set one alarm this month, set it for this day. All times WIB (Jakarta).</p>
-      <ol class="space-y-3 text-xs sm:text-sm">
-        <li class="flex gap-3">
-          <span class="font-extrabold text-amber-300 w-16 shrink-0">00:00</span>
-          <span class="text-stone-200" data-ko="Traveloka EPIC 나이트 세일 오픈(00:00–01:00) — 일본·발리 싼 좌석은 이 한 시간에 나갑니다.">Traveloka EPIC Night Sale opens (00:00–01:00) — the cheap seats for Japan and Bali go in this hour.</span>
-        </li>
-        <li class="flex gap-3">
-          <span class="font-extrabold text-amber-300 w-16 shrink-0">10:00</span>
-          <span class="text-stone-200" data-ko="Traveloka 액티비티 플래시세일, 10:00–11:00.">Traveloka attraction flash sale, 10:00–11:00.</span>
-        </li>
-        <li class="flex gap-3">
-          <span class="font-extrabold text-amber-300 w-16 shrink-0">11:00</span>
-          <span class="text-stone-200" data-ko="Traveloka 항공권 플래시세일(11:00–12:00). 날짜는 오늘 밤에 정하세요; 11시에 노선을 검색하지 마세요.">Traveloka flight flash sale (11:00–12:00). Decide your dates tonight; do not browse routes at 11:00.</span>
-        </li>
-        <li class="flex gap-3">
-          <span class="font-extrabold text-amber-300 w-16 shrink-0">12:00</span>
-          <span class="text-stone-200" data-ko="Traveloka 서프라이즈 쿠폰 구간, 12:00–12:12. 12분입니다.">Traveloka surprise coupon window, 12:00–12:12. Twelve minutes.</span>
-        </li>
-        <li class="flex gap-3">
-          <span class="font-extrabold text-amber-300 w-16 shrink-0">19:00</span>
-          <span class="text-stone-200" data-ko="Traveloka 호텔 플래시세일 — 크리스마스·연말 숙박에 가장 좋은 시간대.">Traveloka hotel flash sale — the best slot for a Christmas or New Year stay.</span>
-        </li>
-        <li class="flex gap-3">
-          <span class="font-extrabold text-amber-300 w-16 shrink-0">23:00</span>
-          <span class="text-stone-200" data-ko="12월 11일 밤: KKday 12.12 쿠폰과 유니버설 스튜디오 재팬 1+1이 00:00 UTC+8에 열립니다. WIB로 23:00입니다.">On the night of 11 Dec: KKday's 12.12 coupons and the Universal Studios Japan buy-1-get-1 open at 12:00 AM UTC+8, which is 23:00 WIB.</span>
-        </li>
-      </ol>
-      <p class="mt-4 text-[11px] text-stone-400" data-ko="쿼터는 세션별·계정별입니다. 시각은 플랫폼이 공지한 일정이라 바뀔 수 있습니다. 중요한 가격이면 결제 전에 화면을 캡처해 두세요.">Quotas are per session and per account; times are the platform's announced schedule and can change. Screenshot the price you saw before checkout if it matters.</p>
-    </section>
-
-    <!-- ================= GUIDES ================= -->
-    <section id="guides" class="scroll-mt-24 mb-8">
-      <div class="text-center mb-5">
-        <span class="text-[11px] font-bold tracking-wider text-[#b3261e] uppercase bg-red-50 px-3 py-1 rounded-full" data-ko="무료 일정">Free Itineraries</span>
-        <h2 class="text-xl sm:text-2xl font-extrabold text-stone-900 mt-2" data-ko="그 싼 항공권으로 어디를 갈지">Where to actually go with those cheap tickets</h2>
-        <p class="text-xs sm:text-sm text-stone-500 mt-1 max-w-xl mx-auto" data-ko="여기 살면서 만든 일정 세 개 — 군더더기 없고, 협찬 식당도 없습니다. 무료이고, 어떤 예약이 돈값을 하는지 제가 아는 이유이기도 합니다.">Three itineraries I built from living here — no filler, no sponsored restaurants. They are free, and they are the reason I know which bookings are worth your money.</p>
-      </div>
-
-      <div class="space-y-3">
-        <a href="https://enoklee.github.io/bangkok-guide/" class="block bg-white rounded-2xl border border-stone-200 p-4 shadow-sm hover:shadow-md hover:border-amber-400 transition">
-          <div class="flex items-start gap-3">
-            <span class="text-2xl">🛕</span>
-            <div class="flex-1">
-              <h3 class="font-extrabold text-sm text-stone-900" data-ko="방콕 4일, 꾸밈없이">4 Days in Bangkok, Unfiltered</h3>
-              <p class="text-xs text-stone-500 mt-0.5" data-ko="낮에는 사원과 길거리 음식, 밤에는 루프톱 살사 — 2년 살고 쓴 일정입니다. 크리스마스 주간은 덥고 붐비는데, 이 동선은 둘 다 피합니다.">Temples and street food by day, rooftop salsa by night — written after two years of living there. Christmas week is hot and busy; this route avoids both.</p>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-blue-50 text-blue-700 px-2 py-0.5 rounded">3 – 12 Dec 2026</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">Ends 12 Dec</span>
             </div>
-            <span class="text-stone-400 text-sm mt-1">→</span>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">12.12 Epic Sale — flights, hotels, attractions</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>🎌 Jakarta ⇄ Japan round trip from <strong class="text-stone-900">Rp 4,000,000</strong> · Jakarta ⇄ Bali from <strong class="text-stone-900">Rp 1,200,000</strong>.</li>
+              <li>⏰ Flash sales WIB: <strong class="text-stone-900">10:00</strong> attractions · <strong class="text-stone-900">11:00</strong> flights · <strong class="text-stone-900">19:00</strong> hotels.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-blue-500"><strong>Conditions:</strong> promo fares apply only to the routes and dates inside the promo, subject to seat/room availability and daily quota; bank coupons do not stack with every voucher.</p>
+            <a href="https://invl.me/clob1c6" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#0064d2] hover:bg-[#0052ae] text-white text-sm font-extrabold rounded-xl transition shadow-sm">See Traveloka promotions <span>→</span></a>
           </div>
-        </a>
+        </article>
+      </section>
 
-        <a href="https://enoklee.github.io/bali-guide/" class="block bg-white rounded-2xl border border-stone-200 p-4 shadow-sm hover:shadow-md hover:border-amber-400 transition">
-          <div class="flex items-start gap-3">
-            <span class="text-2xl">🌴</span>
-            <div class="flex-1">
-              <h3 class="font-extrabold text-sm text-stone-900" data-ko="발리 살사 &amp; 힐링 일정">Bali Salsa &amp; Healing Itinerary</h3>
-              <p class="text-xs text-stone-500 mt-0.5" data-ko="주간 소셜 나이트가 낀 4일 동선에, 3월 연휴용 가족 숙소 추천(녜피·르바란 메모 포함)까지.">A 4-day route with weekly social nights, plus the family stay picks (Nyepi and Lebaran notes included) for the March break.</p>
+      <!-- tiket.com -->
+      <section id="en-tiket" class="scroll-mt-28 mb-4">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#0a3f8f] to-[#1a63c9] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>🎫</span><span class="font-extrabold text-sm tracking-wide">tiket.com</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">YEAR-END</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded">7 Dec 2026 – 3 Jan 2027</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">Indonesia</span>
             </div>
-            <span class="text-stone-400 text-sm mt-1">→</span>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">Year-end discounts with OVO Cash &amp; Gojek PLUS</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>💸 <strong class="text-stone-900">Rp 90,000 off</strong> a Rp 2,000,000+ transaction, up to <strong class="text-stone-900">Rp 175,000 off</strong> from Rp 4,000,000+, with OVO Cash.</li>
+              <li>🛍️ Gojek PLUS: <strong class="text-stone-900">5% off hotels</strong> (max Rp 150,000) and 5% off things-to-do (max Rp 50,000), through 31 Dec 2026.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-indigo-500"><strong>Conditions:</strong> OVO Cash payment and a minimum spend per tier, with limited daily quota; claim Gojek PLUS inside the Gojek app first. Pay-at-hotel bookings are excluded from most of these.</p>
+            <a href="https://invl.app/clob1bq" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#0a3f8f] hover:bg-[#08337a] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Search flights &amp; hotels <span>→</span></a>
           </div>
-        </a>
+        </article>
+      </section>
 
-        <a href="https://enoklee.github.io/jeonju-guide/" class="block bg-white rounded-2xl border border-stone-200 p-4 shadow-sm hover:shadow-md hover:border-amber-400 transition">
-          <div class="flex items-start gap-3">
-            <span class="text-2xl">🌙</span>
-            <div class="flex-1">
-              <h3 class="font-extrabold text-sm text-stone-900" data-ko="전주 할랄 &amp; 한옥 가이드">Jeonju Halal &amp; Hanok Guide</h3>
-              <p class="text-xs text-stone-500 mt-0.5" data-ko="무슬림 여행자에게 맞는 겨울 경유지: 할랄 식당, 한국어 주문 카드, 한옥마을에서 기도할 곳까지.">A winter detour that works for Muslim travellers: halal restaurants, a Korean ordering card, and where to pray in the hanok village.</p>
+      <!-- Airalo -->
+      <section id="en-airalo" class="scroll-mt-28 mb-4">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#ff6b00] to-[#ff9a3c] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>📶</span><span class="font-extrabold text-sm tracking-wide">Airalo</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">eSIM</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-amber-50 text-amber-700 px-2 py-0.5 rounded">Through 31 Dec 2026</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">Code DECEMBER15</span>
             </div>
-            <span class="text-stone-400 text-sm mt-1">→</span>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">Land with data already on — 15% off your first eSIM</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>📱 Code <strong class="text-stone-900">DECEMBER15</strong> takes <strong class="text-stone-900">15% off your first eSIM</strong>.</li>
+              <li>🌏 200+ countries and regions · install it before you fly.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-amber-500"><strong>Conditions:</strong> new customers only, one use per person, not combinable with Airmoney or another referral code. Enter it at checkout and confirm the total drops before you pay.</p>
+            <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Get an Airalo eSIM <span>→</span></a>
           </div>
-        </a>
-      </div>
-    </section>
+        </article>
+      </section>
 
-    <!-- ================= DISCLOSURE ================= -->
-    <section class="bg-white rounded-2xl border border-stone-200 p-5 mb-6">
-      <h2 class="text-sm font-extrabold text-stone-900 mb-2" data-ko="제휴 고지 &amp; 확인 방법">Affiliate disclosure &amp; how I checked this</h2>
-      <p class="text-[11px] sm:text-xs text-stone-600 leading-relaxed" data-ko="이 페이지의 모든 예약 링크는 제휴 링크입니다: 링크로 예약하시면 플랫폼이 저에게 작은 수수료를 주고, 추가로 내시는 돈은 없습니다. 그 수수료가 이 페이지와 무료 가이드를 계속 올려두는 유일한 방법이고, 보시는 가격은 달라지지 않습니다.">
-        Every booking link on this page is an affiliate link: if you book through it, the platform pays me a small commission at no extra cost to you. That commission is the only way this page and the free guides stay online, and it never changes the price you see.
-      </p>
-      <p class="text-[11px] sm:text-xs text-stone-600 leading-relaxed mt-2" data-ko="저는 2026년 12월 6일 각 플랫폼의 프로모션 페이지를 직접 열고, 거기 실제로 공지된 것만 — 기간, 할인율, 최소 결제액, 함정까지 — 적었습니다. 공개 할인을 내놓지 않은 곳(Viator)은 코드를 만들어내지 않고 그렇게 밝힙니다. 쿼터는 소진되고, 캠페인은 일찍 내려가고, 가격은 날짜와 환율에 따라 움직입니다: 결제 화면이 이 페이지보다 항상 우선입니다. 재무·법률 자문이 아닙니다.">
-        I opened each platform's own promotion page on <strong>6 December 2026</strong> and listed only what was actually announced there — the dates, the discount, the minimum spend and the catch. Where a platform published no public discount (Viator), I say so instead of inventing a code. Quotas run out, campaigns get pulled early, and prices change with dates and exchange rates: the checkout page always wins over this page. Nothing here is financial or legal advice.
-      </p>
-      <p class="text-[11px] text-stone-500 mt-2" data-ko="만료된 특가를 보셨나요? 스레드로 알려주시면 그날 고치겠습니다.">Spotted an expired deal? Tell me on Threads and I will fix it the same day.</p>
-    </section>
+      <!-- Wise -->
+      <section id="en-wise" class="scroll-mt-28 mb-5">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#163300] to-[#2f5711] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>💳</span><span class="font-extrabold text-sm tracking-wide">Wise</span></div>
+            <span class="text-[10px] font-bold bg-[#9fe870] text-[#163300] px-2 py-0.5 rounded-full whitespace-nowrap">INVITE</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-lime-50 text-lime-800 px-2 py-0.5 rounded">Always on</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">For the money side</span>
+            </div>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">First transfer fee-free up to 20,000 THB</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>🎁 Fee-free on your <strong class="text-stone-900">first transfer up to 20,000 THB</strong> (about US$600).</li>
+              <li>🌐 Mid-market rate with the fee shown up front · 40+ currencies.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-lime-600"><strong>Conditions:</strong> new customers only; the fee waiver applies to the first transfer up to 20,000 THB, and availability depends on your country of residence.</p>
+            <a href="https://wise.com/invite/dic/chaeminl3" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#163300] hover:bg-[#0f2400] text-[#9fe870] text-sm font-extrabold rounded-xl transition shadow-sm">Open my Wise invite <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Cheat sheet -->
+      <section class="bg-[#0b2e21] text-white rounded-2xl p-4 mb-5">
+        <h2 class="text-sm font-extrabold text-amber-200 mb-1">The 12 December cheat sheet (WIB)</h2>
+        <p class="text-[11px] text-stone-300 mb-3">If you set one alarm this month, set it for this day. All times WIB (Jakarta).</p>
+        <ul class="space-y-2 text-[12.5px]">
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">00:00</span><span class="text-stone-200">Traveloka EPIC Night Sale, 00:00–01:00 — the cheap Japan and Bali seats go in this hour.</span></li>
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">10:00</span><span class="text-stone-200">Attractions flash sale, 10:00–11:00.</span></li>
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">11:00</span><span class="text-stone-200">Flight flash sale, 11:00–12:00 — decide your dates tonight.</span></li>
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">12:00</span><span class="text-stone-200">Surprise coupon window 12:00–12:12. Twelve minutes.</span></li>
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">19:00</span><span class="text-stone-200">Hotel flash sale — the best slot for a Christmas or New Year stay.</span></li>
+        </ul>
+        <p class="mt-3 text-[11px] text-stone-400">Quotas are per session and per account; the platform's schedule can change. Screenshot the price you saw before checkout if it matters.</p>
+      </section>
+
+      <!-- Guides -->
+      <section id="en-guides" class="scroll-mt-28 mb-5">
+        <div class="text-center mb-4">
+          <span class="text-[11px] font-bold tracking-wider text-[#b3261e] uppercase bg-red-50 px-3 py-1 rounded-full">Free itineraries</span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-stone-900 mt-2">Where to actually go with those cheap tickets</h2>
+          <p class="text-xs text-stone-500 mt-1 max-w-xl mx-auto">Two itineraries I built from living here — no filler, no sponsored restaurants.</p>
+        </div>
+        <div class="space-y-2.5">
+          <a href="https://enoklee.github.io/bangkok-guide/" class="block bg-white rounded-2xl border border-stone-200 p-4 shadow-sm hover:shadow-md hover:border-amber-400 transition">
+            <div class="flex items-start gap-3">
+              <span class="text-2xl">🛕</span>
+              <div class="flex-1 min-w-0">
+                <h3 class="font-extrabold text-sm text-stone-900">4 Days in Bangkok, Unfiltered</h3>
+                <p class="text-xs text-stone-500 mt-0.5">Temples and street food by day, rooftop salsa by night — written after two years of living there.</p>
+              </div>
+              <span class="text-stone-400 text-sm mt-1 shrink-0">→</span>
+            </div>
+          </a>
+          <a href="https://enoklee.github.io/bali-guide/" class="block bg-white rounded-2xl border border-stone-200 p-4 shadow-sm hover:shadow-md hover:border-amber-400 transition">
+            <div class="flex items-start gap-3">
+              <span class="text-2xl">🌴</span>
+              <div class="flex-1 min-w-0">
+                <h3 class="font-extrabold text-sm text-stone-900">Bali Salsa &amp; Healing Itinerary</h3>
+                <p class="text-xs text-stone-500 mt-0.5">A 4-day route with weekly social nights, plus the family stay picks for the March break (Nyepi and Lebaran notes included).</p>
+              </div>
+              <span class="text-stone-400 text-sm mt-1 shrink-0">→</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Disclosure -->
+      <section class="bg-white rounded-2xl border border-stone-200 p-4 mb-2">
+        <h2 class="text-sm font-extrabold text-stone-900 mb-2">Affiliate disclosure &amp; how I checked this</h2>
+        <p class="text-[11px] text-stone-600 leading-relaxed">Every booking link on this page is an affiliate link: if you book through it, the platform pays me a small commission at no extra cost to you. That commission is the only way this page and the free guides stay online, and it never changes the price you see.</p>
+        <p class="text-[11px] text-stone-600 leading-relaxed mt-2">I opened each platform's own promotion page on <strong>6 December 2026</strong> and listed only what was actually announced there — the dates, the discount, the minimum spend and the catch. Where a platform published no public discount (Viator), I say so instead of inventing a code. Quotas run out, campaigns get pulled early, and prices change with dates and exchange rates: the checkout page always wins over this page. Nothing here is financial or legal advice.</p>
+        <p class="text-[11px] text-stone-500 mt-2">Spotted an expired deal? Tell me on Threads and I will fix it the same day.</p>
+      </section>
+    </div>
+
+    <!-- ====================================================================== -->
+    <!-- PANEL · BAHASA INDONESIA                                               -->
+    <!-- ====================================================================== -->
+    <div data-langview="id" hidden>
+
+      <section class="bg-white rounded-2xl border border-stone-200 p-4 mb-5 shadow-sm">
+        <h2 class="text-sm font-extrabold text-stone-900 mb-2">Dua aturan sebelum klik</h2>
+        <ul class="space-y-1.5 text-[12.5px] text-stone-600 leading-relaxed">
+          <li><strong class="text-stone-900">Kuota, bukan janji.</strong> Semua promo di sini terbatas dan siapa cepat dia dapat. Kalau diskon tidak muncul di halaman pembayaran, kuotanya sudah habis — jangan bayar sambil berharap muncul belakangan.</li>
+          <li><strong class="text-stone-900">Harga akhir, bukan banner.</strong> Angka di sini adalah yang diumumkan tiap platform pada 6 Desember 2026; halaman pembayaran yang menentukan.</li>
+        </ul>
+        <p class="mt-2 text-[11px] text-stone-500">Tautan di halaman ini adalah tautan afiliasi. Anda membayar harga yang sama; saya mungkin mendapat komisi kecil. Keterangan lengkap di bagian bawah.</p>
+      </section>
+
+      <!-- Traveloka -->
+      <section id="id-traveloka" class="scroll-mt-28 mb-4">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#0064d2] to-[#0a8fe8] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>✈️</span><span class="font-extrabold text-sm tracking-wide">Traveloka</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">12.12 EPIC SALE</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-blue-50 text-blue-700 px-2 py-0.5 rounded">3 – 12 Desember 2026</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">Berakhir 12 Des</span>
+            </div>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">12.12 Epic Sale — tiket pesawat, hotel, atraksi</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>🎌 Jakarta ⇄ Jepang pulang-pergi mulai <strong class="text-stone-900">Rp 4.000.000</strong> · Jakarta ⇄ Bali mulai <strong class="text-stone-900">Rp 1.200.000</strong>.</li>
+              <li>⏰ Flash sale WIB: <strong class="text-stone-900">10.00</strong> atraksi · <strong class="text-stone-900">11.00</strong> tiket pesawat · <strong class="text-stone-900">19.00</strong> hotel.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-blue-500"><strong>Syarat:</strong> harga promo hanya untuk rute dan tanggal di dalam promo, tergantung ketersediaan kursi/kamar dan kuota harian; kupon bank tidak selalu bisa digabung dengan kupon lain.</p>
+            <a href="https://invl.me/clob1c6" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#0064d2] hover:bg-[#0052ae] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Lihat promo Traveloka <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- tiket.com -->
+      <section id="id-tiket" class="scroll-mt-28 mb-4">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#0a3f8f] to-[#1a63c9] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>🎫</span><span class="font-extrabold text-sm tracking-wide">tiket.com</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">AKHIR TAHUN</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded">7 Des 2026 – 3 Jan 2027</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">Indonesia</span>
+            </div>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">Diskon akhir tahun pakai OVO Cash &amp; Gojek PLUS</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>💸 Potongan <strong class="text-stone-900">Rp 90.000</strong> untuk transaksi Rp 2.000.000+, hingga <strong class="text-stone-900">Rp 175.000</strong> dari Rp 4.000.000+, dengan OVO Cash.</li>
+              <li>🛍️ Gojek PLUS: <strong class="text-stone-900">diskon 5% hotel</strong> (maks Rp 150.000) dan 5% atraksi (maks Rp 50.000), sampai 31 Des 2026.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-indigo-500"><strong>Syarat:</strong> perlu pembayaran OVO Cash dan minimum transaksi per tingkat, kuota harian terbatas; manfaat Gojek PLUS harus diklaim dulu di aplikasi Gojek. Pemesanan bayar-di-hotel umumnya tidak termasuk.</p>
+            <a href="https://invl.app/clob1bq" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#0a3f8f] hover:bg-[#08337a] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Cari tiket &amp; hotel di tiket.com <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Airalo -->
+      <section id="id-airalo" class="scroll-mt-28 mb-4">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#ff6b00] to-[#ff9a3c] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>📶</span><span class="font-extrabold text-sm tracking-wide">Airalo</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">eSIM</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-amber-50 text-amber-700 px-2 py-0.5 rounded">Sampai 31 Desember 2026</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">Kode DECEMBER15</span>
+            </div>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">Mendarat langsung online — eSIM pertama diskon 15%</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>📱 Kode <strong class="text-stone-900">DECEMBER15</strong> memberi <strong class="text-stone-900">diskon 15% untuk eSIM pertama</strong>.</li>
+              <li>🌏 Menjangkau 200+ negara dan wilayah · pasang sebelum terbang.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-amber-500"><strong>Syarat:</strong> hanya pelanggan baru, sekali pakai per orang, tidak bisa digabung dengan Airmoney atau kode referral lain. Masukkan di halaman pembayaran dan pastikan totalnya turun sebelum membayar.</p>
+            <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Ambil eSIM Airalo <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Wise -->
+      <section id="id-wise" class="scroll-mt-28 mb-5">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#163300] to-[#2f5711] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>💳</span><span class="font-extrabold text-sm tracking-wide">Wise</span></div>
+            <span class="text-[10px] font-bold bg-[#9fe870] text-[#163300] px-2 py-0.5 rounded-full whitespace-nowrap">UNDANGAN</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-lime-50 text-lime-800 px-2 py-0.5 rounded">Selalu berlaku</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">Untuk urusan uang</span>
+            </div>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">Transfer pertama bebas biaya sampai 20.000 THB</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>🎁 Bebas biaya untuk <strong class="text-stone-900">transfer pertama sampai 20.000 THB</strong> (sekitar US$600).</li>
+              <li>🌐 Kurs mid-market dengan biaya ditampilkan di depan · 40+ mata uang.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-lime-600"><strong>Syarat:</strong> hanya pengguna baru; bebas biaya berlaku untuk transfer pertama sampai 20.000 THB, dan ketersediaannya tergantung negara tempat tinggal.</p>
+            <a href="https://wise.com/invite/dic/chaeminl3" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#163300] hover:bg-[#0f2400] text-[#9fe870] text-sm font-extrabold rounded-xl transition shadow-sm">Buka undangan Wise saya <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Cheat sheet -->
+      <section class="bg-[#0b2e21] text-white rounded-2xl p-4 mb-5">
+        <h2 class="text-sm font-extrabold text-amber-200 mb-1">Cheat sheet 12 Desember (WIB)</h2>
+        <p class="text-[11px] text-stone-300 mb-3">Kalau bulan ini Anda hanya memasang satu alarm, pasang untuk hari ini. Semua waktu WIB (Jakarta).</p>
+        <ul class="space-y-2 text-[12.5px]">
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">00.00</span><span class="text-stone-200">Traveloka EPIC Night Sale, 00.00–01.00 — kursi Jepang dan Bali yang murah habis di jam ini.</span></li>
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">10.00</span><span class="text-stone-200">Flash sale atraksi, 10.00–11.00.</span></li>
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">11.00</span><span class="text-stone-200">Flash sale tiket pesawat, 11.00–12.00 — tentukan tanggal dari malam sebelumnya.</span></li>
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">12.00</span><span class="text-stone-200">Jendela kupon kejutan 12.00–12.12. Dua belas menit.</span></li>
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">19.00</span><span class="text-stone-200">Flash sale hotel — waktu terbaik untuk menginap saat Natal atau Tahun Baru.</span></li>
+        </ul>
+        <p class="mt-3 text-[11px] text-stone-400">Kuota dihitung per sesi dan per akun; jadwal dari platform bisa berubah. Simpan tangkapan layar harga sebelum membayar kalau itu penting.</p>
+      </section>
+
+      <!-- Guides -->
+      <section id="id-guides" class="scroll-mt-28 mb-5">
+        <div class="text-center mb-4">
+          <span class="text-[11px] font-bold tracking-wider text-[#b3261e] uppercase bg-red-50 px-3 py-1 rounded-full">Itinerary gratis</span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-stone-900 mt-2">Mau ke mana dengan tiket murah itu?</h2>
+          <p class="text-xs text-stone-500 mt-1 max-w-xl mx-auto">Dua itinerary yang saya buat dari tinggal di sini — tanpa isian, tanpa restoran bersponsor. (Panduannya dalam bahasa Inggris.)</p>
+        </div>
+        <div class="space-y-2.5">
+          <a href="https://enoklee.github.io/bangkok-guide/" class="block bg-white rounded-2xl border border-stone-200 p-4 shadow-sm hover:shadow-md hover:border-amber-400 transition">
+            <div class="flex items-start gap-3">
+              <span class="text-2xl">🛕</span>
+              <div class="flex-1 min-w-0">
+                <h3 class="font-extrabold text-sm text-stone-900">4 Hari di Bangkok, Tanpa Filter</h3>
+                <p class="text-xs text-stone-500 mt-0.5">Kuil dan street food di siang hari, salsa rooftop di malam hari — ditulis setelah dua tahun tinggal di sana.</p>
+              </div>
+              <span class="text-stone-400 text-sm mt-1 shrink-0">→</span>
+            </div>
+          </a>
+          <a href="https://enoklee.github.io/bali-guide/" class="block bg-white rounded-2xl border border-stone-200 p-4 shadow-sm hover:shadow-md hover:border-amber-400 transition">
+            <div class="flex items-start gap-3">
+              <span class="text-2xl">🌴</span>
+              <div class="flex-1 min-w-0">
+                <h3 class="font-extrabold text-sm text-stone-900">Itinerary Salsa &amp; Healing di Bali</h3>
+                <p class="text-xs text-stone-500 mt-0.5">Rute 4 hari dengan malam sosial mingguan, plus pilihan penginapan keluarga untuk libur Maret (catatan Nyepi dan Lebaran).</p>
+              </div>
+              <span class="text-stone-400 text-sm mt-1 shrink-0">→</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Disclosure -->
+      <section class="bg-white rounded-2xl border border-stone-200 p-4 mb-2">
+        <h2 class="text-sm font-extrabold text-stone-900 mb-2">Keterangan afiliasi &amp; cara saya memeriksanya</h2>
+        <p class="text-[11px] text-stone-600 leading-relaxed">Semua tautan pemesanan di halaman ini adalah tautan afiliasi: kalau Anda memesan lewat tautan itu, platform memberi saya komisi kecil tanpa biaya tambahan untuk Anda. Komisi itulah satu-satunya cara halaman ini dan panduan gratisnya tetap online, dan tidak pernah mengubah harga yang Anda lihat.</p>
+        <p class="text-[11px] text-stone-600 leading-relaxed mt-2">Saya membuka halaman promo masing-masing platform pada <strong>6 Desember 2026</strong> dan hanya menulis yang benar-benar diumumkan di sana — tanggal, besaran diskon, minimum transaksi, dan syaratnya. Untuk platform yang tidak mengumumkan diskon publik (Viator), saya menyebutkannya alih-alih mengarang kode. Kuota bisa habis, kampanye bisa ditarik lebih awal, dan harga bergerak mengikuti tanggal dan kurs: halaman pembayaran selalu menang dari halaman ini. Ini bukan nasihat keuangan atau hukum.</p>
+        <p class="text-[11px] text-stone-500 mt-2">Menemukan promo yang sudah kedaluwarsa? Kabari saya di Threads, akan saya perbaiki hari itu juga.</p>
+      </section>
+    </div>
+
+    <!-- ====================================================================== -->
+    <!-- PANEL · 한국어 (한국 출발)                                          -->
+    <!-- ====================================================================== -->
+    <div data-langview="ko" hidden>
+
+      <section class="bg-white rounded-2xl border border-stone-200 p-4 mb-5 shadow-sm">
+        <h2 class="text-sm font-extrabold text-stone-900 mb-2">누르기 전에 두 가지만</h2>
+        <ul class="space-y-1.5 text-[12.5px] text-stone-600 leading-relaxed">
+          <li><strong class="text-stone-900">쿼터지 약속이 아닙니다.</strong> 전부 수량 한정 선착순입니다. 결제 화면에서 할인이 안 뜨면 쿼터가 끝난 것이니, 나중에 뜨겠지 하고 결제하지 마세요.</li>
+          <li><strong class="text-stone-900">배너가 아니라 최종 결제 금액을 보세요.</strong> 여기 적은 값은 2026년 12월 6일 각 플랫폼이 실제로 공지한 내용이고, 결정은 결제 화면이 합니다.</li>
+        </ul>
+        <p class="mt-2 text-[11px] text-stone-500">이 페이지의 링크는 제휴 링크입니다. 결제 금액은 똑같고, 저는 작은 수수료를 받을 수 있습니다. 전체 고지는 아래에 있습니다.</p>
+      </section>
+
+      <!-- KKday -->
+      <section id="kr-kkday" class="scroll-mt-28 mb-4">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#00a3c4] to-[#1fc8b4] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>🎡</span><span class="font-extrabold text-sm tracking-wide">KKday</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">12.12 크리스마스 세일</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-teal-50 text-teal-700 px-2 py-0.5 rounded">12월 1일 – 14일</span>
+              <span class="text-[11px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">12월 12일 01:00 KST 오픈</span>
+            </div>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">12.12 쿠폰 + 유니버설 스튜디오 재팬 1+1</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>🎟️ 12.12 쿠폰: 일본·동남아 겨울 투어, 픽업, 입장권 최대 <strong class="text-stone-900">20% 할인</strong>.</li>
+              <li>🎢 <strong class="text-stone-900">USJ 1+1</strong>도 같은 시각에 열립니다 — 수량 한정이라 금방 사라집니다.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-teal-500"><strong>조건:</strong> 1인 1회, 최소 결제액과 할인 한도가 있고, 일부는 특정 KKday 사이트 전용입니다. 예약을 취소해도 쿠폰은 재발급되지 않습니다.</p>
+            <a href="https://invl.me/clob1bz" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#00a3c4] hover:bg-[#008da9] text-white text-sm font-extrabold rounded-xl transition shadow-sm">KKday 12.12 세일 열기 <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- HopeGoo -->
+      <section id="kr-hopegoo" class="scroll-mt-28 mb-4">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#f05a28] to-[#ff8a3d] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>🏨</span><span class="font-extrabold text-sm tracking-wide">HopeGoo</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">얼리버드</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-orange-50 text-orange-700 px-2 py-0.5 rounded">11월 9일 – 12월 27일</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">매일 쿠폰</span>
+            </div>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">코드 없이 받는 쿠폰 7장 — 받은 날부터 7일</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>🎫 국제선 순운임 HK$1,000 이상 <strong class="text-stone-900">HK$45–65 할인</strong> · 홍콩·마카오·대만 호텔 <strong class="text-stone-900">10%</strong> (최대 HK$188).</li>
+              <li>🎮 화요일엔 국제 호텔 <strong class="text-stone-900">최대 20%</strong> (최대 HK$288).</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-orange-500"><strong>조건:</strong> 쿠폰은 받은 날부터 7일 뒤 만료 — 예약할 날 받으세요. 일부는 앱 전용이고 주문당 1장만 쓸 수 있습니다.</p>
+            <a href="https://www.anrdoezrs.net/click-101925448-17311342" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#f05a28] hover:bg-[#d94d1f] text-white text-sm font-extrabold rounded-xl transition shadow-sm">HopeGoo 열고 쿠폰 받기 <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Viator -->
+      <section id="kr-viator" class="scroll-mt-28 mb-4">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#00875a] to-[#00b087] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>🎆</span><span class="font-extrabold text-sm tracking-wide">Viator</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">내 샵</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">크리스마스 이브 · 연말</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">방콕 · 발리 · 시드니</span>
+            </div>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">가장 먼저 매진되는 밤 — 24시간 전 무료취소</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>✅ 디너크루즈·루프톱·사원 투어, 대부분 <strong class="text-stone-900">24시간 전까지 무료 취소</strong> (상품별 정책).</li>
+              <li>💳 다수 투어가 <strong class="text-stone-900">'지금 예약, 나중에 결제'</strong>라 오늘 돈을 내지 않고 이브 자리를 잡아둘 수 있습니다.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-emerald-500"><strong>참고:</strong> Viator는 사이트 전체에 공개된 상시 코드가 없습니다 — 없는 코드를 만들지 않겠습니다. 성수기엔 예약 기간과 취소 조건이 5% 코드보다 중요합니다.</p>
+            <a href="https://vi.me/s/overseaslifelab" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#00875a] hover:bg-[#006f4a] text-white text-sm font-extrabold rounded-xl transition shadow-sm">제 Viator 샵 둘러보기 <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- Airalo -->
+      <section id="kr-airalo" class="scroll-mt-28 mb-5">
+        <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-[#ff6b00] to-[#ff9a3c] px-4 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 text-white"><span>📶</span><span class="font-extrabold text-sm tracking-wide">Airalo</span></div>
+            <span class="text-[10px] font-bold bg-white/20 text-white px-2 py-0.5 rounded-full whitespace-nowrap">eSIM</span>
+          </div>
+          <div class="p-4">
+            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+              <span class="text-[11px] font-bold bg-amber-50 text-amber-700 px-2 py-0.5 rounded">12월 31일까지</span>
+              <span class="text-[11px] font-semibold bg-stone-100 text-stone-600 px-2 py-0.5 rounded">DECEMBER15</span>
+            </div>
+            <h3 class="font-extrabold text-base text-stone-900 leading-snug">도착하면 데이터가 켜져 있게 — 첫 eSIM 15% 할인</h3>
+            <ul class="mt-2 space-y-1 text-[12.5px] text-stone-600 leading-relaxed">
+              <li>📱 코드 <strong class="text-stone-900">DECEMBER15</strong>로 <strong class="text-stone-900">첫 eSIM 15% 할인</strong>.</li>
+              <li>🌏 200개국 이상 · 비행기 타기 전에 설치해 두면 됩니다.</li>
+            </ul>
+            <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-amber-500"><strong>조건:</strong> 신규 고객만, 1인 1회, Airmoney나 다른 추천 코드와 중복 불가. 결제 화면에서 입력하고 총액이 내려가는지 확인한 뒤 결제하세요.</p>
+            <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Airalo eSIM 받기 <span>→</span></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- KST timing -->
+      <section class="bg-[#0b2e21] text-white rounded-2xl p-4 mb-5">
+        <h2 class="text-sm font-extrabold text-amber-200 mb-1">한국 출발 타이밍 (KST)</h2>
+        <p class="text-[11px] text-stone-300 mb-3">한국 시간으로만 적었습니다. 플랫폼 공지는 UTC+8 기준이라 1시간 당겨집니다.</p>
+        <ul class="space-y-2 text-[12.5px]">
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">01:00</span><span class="text-stone-200">12월 12일 — KKday 12.12 쿠폰과 USJ 1+1이 동시에 열립니다(00:00 UTC+8).</span></li>
+          <li class="flex gap-3"><span class="font-extrabold text-amber-300 w-12 shrink-0">7일</span><span class="text-stone-200">HopeGoo 쿠폰은 받은 날부터 7일 — 예약할 날 받으세요.</span></li>
+        </ul>
+        <p class="mt-3 text-[11px] text-stone-400">수량은 세션별·계정별이고, 일정은 플랫폼이 바꿀 수 있습니다.</p>
+      </section>
+
+      <!-- Guides -->
+      <section id="kr-guides" class="scroll-mt-28 mb-5">
+        <div class="text-center mb-4">
+          <span class="text-[11px] font-bold tracking-wider text-[#b3261e] uppercase bg-red-50 px-3 py-1 rounded-full">무료 일정</span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-stone-900 mt-2">그 항공권으로 어디를 갈지</h2>
+          <p class="text-xs text-stone-500 mt-1 max-w-xl mx-auto">여기 살면서 만든 일정 두 개 — 군더더기 없고, 협찬 식당도 없습니다. 무료입니다.</p>
+        </div>
+        <div class="space-y-2.5">
+          <a href="https://enoklee.github.io/bangkok-guide/" class="block bg-white rounded-2xl border border-stone-200 p-4 shadow-sm hover:shadow-md hover:border-amber-400 transition">
+            <div class="flex items-start gap-3">
+              <span class="text-2xl">🛕</span>
+              <div class="flex-1 min-w-0">
+                <h3 class="font-extrabold text-sm text-stone-900">방콕 4일, 꾸밈없이</h3>
+                <p class="text-xs text-stone-500 mt-0.5">낮에는 사원과 길거리 음식, 밤에는 루프톱 살사 — 2년 살고 쓴 일정입니다.</p>
+              </div>
+              <span class="text-stone-400 text-sm mt-1 shrink-0">→</span>
+            </div>
+          </a>
+          <a href="https://enoklee.github.io/bali-guide/" class="block bg-white rounded-2xl border border-stone-200 p-4 shadow-sm hover:shadow-md hover:border-amber-400 transition">
+            <div class="flex items-start gap-3">
+              <span class="text-2xl">🌴</span>
+              <div class="flex-1 min-w-0">
+                <h3 class="font-extrabold text-sm text-stone-900">발리 살사 &amp; 힐링 일정</h3>
+                <p class="text-xs text-stone-500 mt-0.5">주간 소셜 나이트가 낀 4일 동선에, 3월 연휴용 가족 숙소 추천(녜피·르바란 메모 포함)까지.</p>
+              </div>
+              <span class="text-stone-400 text-sm mt-1 shrink-0">→</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Disclosure -->
+      <section class="bg-white rounded-2xl border border-stone-200 p-4 mb-2">
+        <h2 class="text-sm font-extrabold text-stone-900 mb-2">제휴 고지 &amp; 확인 방법</h2>
+        <p class="text-[11px] text-stone-600 leading-relaxed">이 페이지의 모든 예약 링크는 제휴 링크입니다: 링크로 예약하시면 플랫폼이 저에게 작은 수수료를 주고, 추가로 내시는 돈은 없습니다. 그 수수료가 이 페이지와 무료 가이드를 계속 올려두는 유일한 방법이고, 보시는 가격은 달라지지 않습니다.</p>
+        <p class="text-[11px] text-stone-600 leading-relaxed mt-2">저는 2026년 12월 6일 각 플랫폼의 프로모션 페이지를 직접 열고, 거기 실제로 공지된 것만 — 기간, 할인율, 최소 결제액, 함정까지 — 적었습니다. 공개 할인을 내놓지 않은 곳(Viator)은 코드를 만들어내지 않고 그렇게 밝힙니다. 쿼터는 소진되고, 캠페인은 일찍 내려가고, 가격은 날짜와 환율에 따라 움직입니다: 결제 화면이 이 페이지보다 항상 우선입니다. 재무·법률 자문이 아닙니다.</p>
+        <p class="text-[11px] text-stone-500 mt-2">만료된 특가를 보셨나요? 스레드로 알려주시면 그날 고치겠습니다.</p>
+      </section>
+    </div>
 
   </main>
 
   <!-- Footer -->
-  <footer class="bg-[#08251b] text-stone-400 px-5 py-8">
+  <footer class="bg-[#08251b] text-stone-400 px-5 py-7">
     <div class="max-w-2xl mx-auto text-center">
       <div class="text-sm font-extrabold text-white mb-1">🎄 Overseas Life Lab</div>
-      <p class="text-[11px] leading-relaxed mb-4" data-ko="동남아에 사는 교민과 여행자를 위한 연말 특가.&lt;br&gt;인도네시아 땅그랑에서 운영합니다.">Year-end deals for expats and travellers living in Southeast Asia.<br>Based in Tangerang, Indonesia.</p>
-      <div class="flex flex-wrap items-center justify-center gap-2 text-[11px] font-semibold mb-4">
-        <a href="https://www.threads.com/@overseaslifelab" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition" data-ko="스레드 @overseaslifelab">@overseaslifelab on Threads</a>
-        <a href="https://enoklee.github.io/bangkok-guide/" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition" data-ko="방콕 가이드">Bangkok Guide</a>
-        <a href="https://enoklee.github.io/bali-guide/" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition" data-ko="발리 가이드">Bali Guide</a>
-        <a href="https://enoklee.github.io/jeonju-guide/" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition" data-ko="전주 가이드">Jeonju Guide</a>
+      <div data-langview="en">
+        <p class="text-[11px] leading-relaxed mb-4">Year-end deals for expats and travellers in Southeast Asia.<br>Based in Tangerang, Indonesia.</p>
       </div>
-      <p class="text-[10px] text-stone-500" data-ko="특가 확인 2026년 12월 6일 · 가격과 재고는 각 플랫폼이 정합니다. · © 2026 Overseas Life Lab">Deals verified 6 December 2026 · Prices and availability are set by each platform, not by me. · © 2026 Overseas Life Lab</p>
+      <div data-langview="id" hidden>
+        <p class="text-[11px] leading-relaxed mb-4">Promo akhir tahun untuk ekspatriat dan pelancong di Asia Tenggara.<br>Berbasis di Tangerang, Indonesia.</p>
+      </div>
+      <div data-langview="ko" hidden>
+        <p class="text-[11px] leading-relaxed mb-4">동남아에 사는 교민과 여행자를 위한 연말 특가.<br>인도네시아 땅그랑에서 운영합니다.</p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-2 text-[11px] font-semibold mb-4">
+        <a href="https://www.threads.com/@overseaslifelab" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition">@overseaslifelab</a>
+        <a href="https://enoklee.github.io/bangkok-guide/" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition">Bangkok Guide</a>
+        <a href="https://enoklee.github.io/bali-guide/" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition">Bali Guide</a>
+      </div>
+      <div data-langview="en">
+        <p class="text-[10px] text-stone-500">Deals verified 6 December 2026 · Prices and availability are set by each platform, not by me. · © 2026 Overseas Life Lab</p>
+      </div>
+      <div data-langview="id" hidden>
+        <p class="text-[10px] text-stone-500">Promo diperiksa 6 Desember 2026 · Harga dan ketersediaan ditentukan tiap platform, bukan oleh saya. · © 2026 Overseas Life Lab</p>
+      </div>
+      <div data-langview="ko" hidden>
+        <p class="text-[10px] text-stone-500">특가 확인 2026년 12월 6일 · 가격과 재고는 각 플랫폼이 정합니다. · © 2026 Overseas Life Lab</p>
+      </div>
     </div>
   </footer>
 
@@ -486,43 +756,68 @@
     (function () {
       var TITLES = {
         en: "December & Christmas Travel Deals 2026 (12.12, Year-End) | Overseas Life Lab",
+        id: "Promo Perjalanan Desember & Natal 2026 (12.12, Akhir Tahun) | Overseas Life Lab",
         ko: "2026년 12월·크리스마스 여행 특가 (12.12·연말) | Overseas Life Lab"
       };
-      var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-ko]'));
-      var original = nodes.map(function (el) { return el.innerHTML; });
-      var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]'));
+      var views = Array.prototype.slice.call(document.querySelectorAll('[data-langview]'));
+      var langBtns = Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]'));
+      var tabBtns = Array.prototype.slice.call(document.querySelectorAll('[data-tab-btn]'));
+      var lastIdLang = 'en';
 
-      function applyLang(lang) {
-        var ko = lang === 'ko';
-        nodes.forEach(function (el, i) {
-          el.innerHTML = ko ? el.getAttribute('data-ko') : original[i];
-        });
-        document.documentElement.lang = ko ? 'ko' : 'en';
-        document.title = TITLES[ko ? 'ko' : 'en'];
-        buttons.forEach(function (b) {
-          b.setAttribute('aria-pressed', b.getAttribute('data-lang-btn') === (ko ? 'ko' : 'en') ? 'true' : 'false');
-        });
+      function stateFromUrl() {
+        var m, lang = (location.search.match(/[?&]lang=(en|id|ko)\b/i) || [])[1];
+        var tab = (location.search.match(/[?&]tab=(id|kr)\b/i) || [])[1];
+        if (lang) { lang = lang.toLowerCase(); }
+        if (tab) { tab = tab.toLowerCase(); }
+        if (lang === 'ko' || tab === 'kr') { return 'ko'; }
+        if (lang === 'id') { return 'id'; }
+        return 'en';
       }
 
-      function setLang(lang, changeUrl) {
-        applyLang(lang);
+      function render(view, changeUrl) {
+        if (view !== 'en' && view !== 'id') { view = 'ko'; }
+        views.forEach(function (el) {
+          el.hidden = el.getAttribute('data-langview') !== view;
+        });
+        document.documentElement.lang = view === 'ko' ? 'ko' : (view === 'id' ? 'id' : 'en');
+        document.documentElement.setAttribute('data-lv', view);
+        document.title = TITLES[view];
+        langBtns.forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-lang-btn') === view ? 'true' : 'false');
+        });
+        if (view !== 'ko') { lastIdLang = view; }
+        var tab = view === 'ko' ? 'kr' : 'id';
+        tabBtns.forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-tab-btn') === tab ? 'true' : 'false');
+        });
         if (changeUrl && window.history && history.replaceState) {
           var parts = location.search.replace(/^\?/, '').split('&').filter(function (p) {
-            return p && !/^lang=/i.test(p);
+            return p && !/^(tab|lang)=/i.test(p);
           });
-          if (lang === 'ko') { parts.push('lang=ko'); }
+          if (view === 'ko') {
+            parts.unshift('tab=kr');
+          } else {
+            parts.unshift('tab=id');
+            if (view === 'id') { parts.push('lang=id'); }
+          }
           history.replaceState(null, '', location.pathname + (parts.length ? '?' + parts.join('&') : '') + location.hash);
         }
       }
 
-      buttons.forEach(function (b) {
+      langBtns.forEach(function (b) {
         b.addEventListener('click', function () {
-          setLang(b.getAttribute('data-lang-btn'), true);
+          render(b.getAttribute('data-lang-btn'), true);
         });
       });
 
-      var m = location.search.match(/[?&]lang=(ko|en)\b/i);
-      applyLang(m && m[1].toLowerCase() === 'ko' ? 'ko' : 'en');
+      tabBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var t = b.getAttribute('data-tab-btn');
+          render(t === 'kr' ? 'ko' : lastIdLang, true);
+        });
+      });
+
+      render(stateFromUrl(), false);
     })();
   </script>
 

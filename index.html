@@ -82,6 +82,19 @@
     .tab-btn[aria-pressed="true"] .tab-sub { color: rgba(255,255,255,0.62); }
     .tab-sub { color: #78716c; }
     [hidden] { display: none !important; }
+    /* Deal filter chips + copy-code chip + toast */
+    .deal-chip { appearance: none; cursor: pointer; font-family: inherit; font-size: 11.5px; font-weight: 700; line-height: 1.3; padding: 5px 11px; border-radius: 9999px; border: 1px solid #e7e5e4; background: #ffffff; color: #57534e; transition: background-color .15s ease, color .15s ease, border-color .15s ease; white-space: nowrap; }
+    .deal-chip:hover { border-color: #d6d3d1; color: #b3261e; }
+    .deal-chip[aria-pressed="true"] { background: #0b2e21; border-color: #0b2e21; color: #ffffff; }
+    .deal-chip[aria-pressed="true"]:hover { color: #fcd34d; border-color: #0b2e21; }
+    .codechip { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font-family: inherit; font-size: 11px; line-height: 1.5; padding: 4px 9px; border-radius: 8px; border: 1px dashed #d6d3d1; background: #fbf7ef; color: #44403c; transition: background-color .15s ease, border-color .15s ease; }
+    .codechip b { font-weight: 800; letter-spacing: 0.04em; }
+    .codechip span { font-size: 9.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #a8a29e; }
+    .codechip:hover { background: #fff7e6; border-color: #f59e0b; }
+    html[lang="ko"] .codechip span { letter-spacing: 0.02em; }
+    .toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 14px); background: #08251b; color: #fbf7ef; font-size: 12px; font-weight: 700; padding: 9px 16px; border-radius: 9999px; box-shadow: 0 10px 26px rgba(8,37,27,.3); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; z-index: 200; max-width: 88vw; text-align: center; }
+    .toast.on { opacity: 1; transform: translate(-50%, 0); }
+    [hidden] { display: none !important; }
     /* Pre-paint language lock, set from the URL in <head> so a KR/ID link never flashes English */
     html[data-lv="en"] [data-langview="id"], html[data-lv="en"] [data-langview="ko"],
     html[data-lv="id"] [data-langview="en"], html[data-lv="id"] [data-langview="ko"],
@@ -255,11 +268,15 @@
           <li><strong class="text-stone-900">Quota, not promise.</strong> Everything here is first-come and limited. If the discount does not show at checkout, the quota is gone — do not pay hoping it appears later.</li>
           <li><strong class="text-stone-900">Final price, not banner.</strong> These are what each platform announced on 6 December 2026; the checkout page decides.</li>
         </ul>
-        <p class="mt-2 text-[11px] text-stone-500">Links here are affiliate links. You pay the same price; I may earn a small commission. Full disclosure at the bottom.</p>
-      </section>
+        <p class="mt-2 text-[11px] text-stone-500">Links here are affiliate links. You pay the same price; I may earn a small commission.       <div class="flex flex-wrap items-center gap-1.5 mb-4" data-mood role="group" aria-label="Filter the deals">
+        <button type="button" class="deal-chip" data-deal-tag="all" aria-pressed="true">All</button>
+        <button type="button" class="deal-chip" data-deal-tag="stay" aria-pressed="false">✈️ Flights &amp; stays</button>
+        <button type="button" class="deal-chip" data-deal-tag="data" aria-pressed="false">📶 Data &amp; eSIM</button>
+        <button type="button" class="deal-chip" data-deal-tag="money" aria-pressed="false">💳 Money</button>
+      </div>
 
       <!-- Traveloka -->
-      <section id="en-traveloka" class="scroll-mt-28 mb-4">
+      <section id="en-traveloka" class="scroll-mt-28 mb-4" data-deal="stay">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#0064d2] to-[#0a8fe8] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>✈️</span><span class="font-extrabold text-sm tracking-wide">Traveloka</span></div>
@@ -282,7 +299,7 @@
       </section>
 
       <!-- tiket.com -->
-      <section id="en-tiket" class="scroll-mt-28 mb-4">
+      <section id="en-tiket" class="scroll-mt-28 mb-4" data-deal="stay">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#0a3f8f] to-[#1a63c9] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>🎫</span><span class="font-extrabold text-sm tracking-wide">tiket.com</span></div>
@@ -305,7 +322,7 @@
       </section>
 
       <!-- Airalo -->
-      <section id="en-airalo" class="scroll-mt-28 mb-4">
+      <section id="en-airalo" class="scroll-mt-28 mb-4" data-deal="data">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#ff6b00] to-[#ff9a3c] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>📶</span><span class="font-extrabold text-sm tracking-wide">Airalo</span></div>
@@ -322,13 +339,17 @@
               <li>200+ countries and regions · install it before you fly.</li>
             </ul>
             <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-amber-500"><strong>Conditions:</strong> new customers only, one use per person, not combinable with Airmoney or another referral code. Enter it at checkout and confirm the total drops before you pay.</p>
-            <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Get an Airalo eSIM <span>→</span></a>
+            <div class="mt-3 flex items-center justify-between gap-2">
+              <button type="button" class="codechip" data-copy="DECEMBER15" data-copied="Copied"><b>DECEMBER15</b><span>Copy</span></button>
+              <span class="text-[10px] text-stone-400">enter at checkout</span>
+            </div>
+            <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-2 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Get an Airalo eSIM <span>→</span></a>
           </div>
         </article>
       </section>
 
       <!-- Wise -->
-      <section id="en-wise" class="scroll-mt-28 mb-5">
+      <section id="en-wise" class="scroll-mt-28 mb-5" data-deal="money">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#163300] to-[#2f5711] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>💳</span><span class="font-extrabold text-sm tracking-wide">Wise</span></div>
@@ -415,11 +436,15 @@
           <li><strong class="text-stone-900">Kuota, bukan janji.</strong> Semua promo di sini terbatas dan siapa cepat dia dapat. Kalau diskon tidak muncul di halaman pembayaran, kuotanya sudah habis — jangan bayar sambil berharap muncul belakangan.</li>
           <li><strong class="text-stone-900">Harga akhir, bukan banner.</strong> Angka di sini adalah yang diumumkan tiap platform pada 6 Desember 2026; halaman pembayaran yang menentukan.</li>
         </ul>
-        <p class="mt-2 text-[11px] text-stone-500">Tautan di halaman ini adalah tautan afiliasi. Anda membayar harga yang sama; saya mungkin mendapat komisi kecil. Keterangan lengkap di bagian bawah.</p>
-      </section>
+        <p class="mt-2 text-[11px] text-stone-500">Tautan di halaman ini adalah tautan afiliasi. Anda membayar harga yang sama; saya mungkin mendapat komisi kecil.       <div class="flex flex-wrap items-center gap-1.5 mb-4" data-mood role="group" aria-label="Saring promo">
+        <button type="button" class="deal-chip" data-deal-tag="all" aria-pressed="true">Semua</button>
+        <button type="button" class="deal-chip" data-deal-tag="stay" aria-pressed="false">✈️ Tiket &amp; penginapan</button>
+        <button type="button" class="deal-chip" data-deal-tag="data" aria-pressed="false">📶 Data &amp; eSIM</button>
+        <button type="button" class="deal-chip" data-deal-tag="money" aria-pressed="false">💳 Uang</button>
+      </div>
 
       <!-- Traveloka -->
-      <section id="id-traveloka" class="scroll-mt-28 mb-4">
+      <section id="id-traveloka" class="scroll-mt-28 mb-4" data-deal="stay">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#0064d2] to-[#0a8fe8] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>✈️</span><span class="font-extrabold text-sm tracking-wide">Traveloka</span></div>
@@ -442,7 +467,7 @@
       </section>
 
       <!-- tiket.com -->
-      <section id="id-tiket" class="scroll-mt-28 mb-4">
+      <section id="id-tiket" class="scroll-mt-28 mb-4" data-deal="stay">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#0a3f8f] to-[#1a63c9] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>🎫</span><span class="font-extrabold text-sm tracking-wide">tiket.com</span></div>
@@ -465,7 +490,7 @@
       </section>
 
       <!-- Airalo -->
-      <section id="id-airalo" class="scroll-mt-28 mb-4">
+      <section id="id-airalo" class="scroll-mt-28 mb-4" data-deal="data">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#ff6b00] to-[#ff9a3c] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>📶</span><span class="font-extrabold text-sm tracking-wide">Airalo</span></div>
@@ -482,13 +507,17 @@
               <li>Menjangkau 200+ negara dan wilayah · pasang sebelum terbang.</li>
             </ul>
             <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-amber-500"><strong>Syarat:</strong> hanya pelanggan baru, sekali pakai per orang, tidak bisa digabung dengan Airmoney atau kode referral lain. Masukkan di halaman pembayaran dan pastikan totalnya turun sebelum membayar.</p>
-            <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Ambil eSIM Airalo <span>→</span></a>
+            <div class="mt-3 flex items-center justify-between gap-2">
+              <button type="button" class="codechip" data-copy="DECEMBER15" data-copied="Tersalin"><b>DECEMBER15</b><span>Salin</span></button>
+              <span class="text-[10px] text-stone-400">masukkan saat bayar</span>
+            </div>
+            <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-2 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Ambil eSIM Airalo <span>→</span></a>
           </div>
         </article>
       </section>
 
       <!-- Wise -->
-      <section id="id-wise" class="scroll-mt-28 mb-5">
+      <section id="id-wise" class="scroll-mt-28 mb-5" data-deal="money">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#163300] to-[#2f5711] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>💳</span><span class="font-extrabold text-sm tracking-wide">Wise</span></div>
@@ -575,11 +604,15 @@
           <li><strong class="text-stone-900">쿼터지 약속이 아닙니다.</strong> 전부 수량 한정 선착순입니다. 결제 화면에서 할인이 안 뜨면 쿼터가 끝난 것이니, 나중에 뜨겠지 하고 결제하지 마세요.</li>
           <li><strong class="text-stone-900">배너가 아니라 최종 결제 금액을 보세요.</strong> 여기 적은 값은 2026년 12월 6일 각 플랫폼이 실제로 공지한 내용이고, 결정은 결제 화면이 합니다.</li>
         </ul>
-        <p class="mt-2 text-[11px] text-stone-500">이 페이지의 링크는 제휴 링크입니다. 결제 금액은 똑같고, 저는 작은 수수료를 받을 수 있습니다. 전체 고지는 아래에 있습니다.</p>
-      </section>
+        <p class="mt-2 text-[11px] text-stone-500">이 페이지의 링크는 제휴 링크입니다. 결제 금액은 똑같고, 저는 작은 수수료를 받을 수 있습니다.       <div class="flex flex-wrap items-center gap-1.5 mb-4" data-mood role="group" aria-label="특가 걸러 보기">
+        <button type="button" class="deal-chip" data-deal-tag="all" aria-pressed="true">전체</button>
+        <button type="button" class="deal-chip" data-deal-tag="stay" aria-pressed="false">✈️ 항공·숙소</button>
+        <button type="button" class="deal-chip" data-deal-tag="tour" aria-pressed="false">🎫 투어·입장권</button>
+        <button type="button" class="deal-chip" data-deal-tag="data" aria-pressed="false">📶 데이터·eSIM</button>
+      </div>
 
       <!-- KKday -->
-      <section id="kr-kkday" class="scroll-mt-28 mb-4">
+      <section id="kr-kkday" class="scroll-mt-28 mb-4" data-deal="tour">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#00a3c4] to-[#1fc8b4] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>🎡</span><span class="font-extrabold text-sm tracking-wide">KKday</span></div>
@@ -602,7 +635,7 @@
       </section>
 
       <!-- HopeGoo -->
-      <section id="kr-hopegoo" class="scroll-mt-28 mb-4">
+      <section id="kr-hopegoo" class="scroll-mt-28 mb-4" data-deal="stay">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#f05a28] to-[#ff8a3d] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>🏨</span><span class="font-extrabold text-sm tracking-wide">HopeGoo</span></div>
@@ -625,7 +658,7 @@
       </section>
 
       <!-- Viator -->
-      <section id="kr-viator" class="scroll-mt-28 mb-4">
+      <section id="kr-viator" class="scroll-mt-28 mb-4" data-deal="tour">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#00875a] to-[#00b087] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>🎆</span><span class="font-extrabold text-sm tracking-wide">Viator</span></div>
@@ -648,7 +681,7 @@
       </section>
 
       <!-- Airalo -->
-      <section id="kr-airalo" class="scroll-mt-28 mb-5">
+      <section id="kr-airalo" class="scroll-mt-28 mb-5" data-deal="data">
         <article class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-hidden">
           <div class="bg-gradient-to-r from-[#ff6b00] to-[#ff9a3c] px-4 py-2.5 flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-white"><span>📶</span><span class="font-extrabold text-sm tracking-wide">Airalo</span></div>
@@ -665,7 +698,11 @@
               <li>200개국 이상 · 비행기 타기 전에 설치해 두면 됩니다.</li>
             </ul>
             <p class="mt-2 text-[11px] text-stone-600 bg-stone-50 p-2 rounded-lg border-l-2 border-amber-500"><strong>조건:</strong> 신규 고객만, 1인 1회, Airmoney나 다른 추천 코드와 중복 불가. 결제 화면에서 입력하고 총액이 내려가는지 확인한 뒤 결제하세요.</p>
-            <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-3 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Airalo eSIM 받기 <span>→</span></a>
+            <div class="mt-3 flex items-center justify-between gap-2">
+              <button type="button" class="codechip" data-copy="DECEMBER15" data-copied="복사했습니다"><b>DECEMBER15</b><span>복사</span></button>
+              <span class="text-[10px] text-stone-400">결제 화면에서 입력</span>
+            </div>
+            <a href="https://airalo.go.link/5zfCT" target="_blank" rel="noopener noreferrer sponsored" class="mt-2 flex items-center justify-center gap-2 w-full px-4 py-3 bg-[#ff6b00] hover:bg-[#e05e00] text-white text-sm font-extrabold rounded-xl transition shadow-sm">Airalo eSIM 받기 <span>→</span></a>
           </div>
         </article>
       </section>
@@ -819,6 +856,63 @@
       });
 
       render(stateFromUrl(), false);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      Array.prototype.slice.call(document.querySelectorAll('[data-mood]')).forEach(function (row) {
+        row.addEventListener('click', function (e) {
+          var btn = e.target.closest ? e.target.closest('button[data-deal-tag]') : null;
+          if (!btn) { return; }
+          var tag = btn.getAttribute('data-deal-tag');
+          Array.prototype.slice.call(row.querySelectorAll('button')).forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+          var panel = row.closest('[data-langview]') || document;
+          Array.prototype.slice.call(panel.querySelectorAll('[data-deal]')).forEach(function (sec) {
+            sec.hidden = tag !== 'all' && sec.getAttribute('data-deal') !== tag;
+          });
+        });
+      });
+
+      var toast = document.createElement('div');
+      toast.className = 'toast';
+      toast.setAttribute('role', 'status');
+      toast.setAttribute('aria-live', 'polite');
+      document.body.appendChild(toast);
+      var timer;
+      function flash(msg) {
+        toast.textContent = msg;
+        toast.classList.add('on');
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove('on'); }, 1900);
+      }
+      Array.prototype.slice.call(document.querySelectorAll('[data-copy]')).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var code = btn.getAttribute('data-copy');
+          var msg = (btn.getAttribute('data-copied') || 'Copied') + ' \u00b7 ' + code;
+          var fallback = function () {
+            try {
+              var ta = document.createElement('textarea');
+              ta.value = code;
+              ta.setAttribute('readonly', '');
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.select();
+              document.execCommand('copy');
+              document.body.removeChild(ta);
+              flash(msg);
+            } catch (err) { flash(code); }
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(function () { flash(msg); }, fallback);
+          } else {
+            fallback();
+          }
+        });
+      });
     })();
   </script>
 
